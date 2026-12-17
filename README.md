@@ -6,9 +6,10 @@ feeds, and displays artwork, current values and diagnostic views. The build
 declares `build/main_display` as its executable and `build/libmain-display.a`
 as its module archive.
 
-**Source snapshot reviewed: 17 December 2026.** `make all` and `make check`
-passed in WSL after the Target Generator overlay change. A live simulator
-multicast stream and physical devices were not tested.
+**Source snapshot reviewed: 17 December 2026.** The multicast PPI change passed
+`make check` in WSL. After the drive-relative video box change, `make all`,
+`test_gui_render`, and `test_config_loader` passed; the full check stalled in
+`test_runtime_services`. A live simulator stream was not tested.
 
 **The current application is no longer diagnostic-only or universally read-only.**
 WCS/CCE/joystick receivers, GUI tracking-command integration and tracking
@@ -493,7 +494,7 @@ Current limitations identified during source review:
 - Real hardware support, packet compatibility, multicast routing/interface behavior, HTTP/RTSP availability and long-duration resource behavior were not tested here.
 - Repeated header/type names and older adapter interfaces mean a compiled archive is not proof that arbitrary module combinations are compatible.
 - Old API counts and missing-feature reports describe older source snapshots. Several formerly missing APIs and integrations have since appeared.
-- The Target Generator change passed `make all` and `make check` in WSL; a live multicast end-to-end check remains pending.
+- The multicast PPI change passed `make check` in WSL. For the later video box change, `make all`, `test_gui_render`, and `test_config_loader` passed; the full check stalled in `test_runtime_services`. Live multicast end-to-end testing remains pending.
 
 ## Historical reference documents
 

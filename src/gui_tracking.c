@@ -440,54 +440,105 @@ static double display_fov_deg(const TrackContext *ctx) {
     return fov.has_value && fov.value > 0 ? fov.value : 0.0;
 }
 
+/* Complete square target marker centred on (x, y). */
+static void draw_target_brackets(cairo_t *cr, double x, double y, double side) {
+    cairo_rectangle(cr, x - side / 2.0, y - side / 2.0, side, side);
+    cairo_stroke(cr);
+}
+
 /* Simulator pan/tilt are absolute drive angles. The current drive boresight is
- * the video center; project their angular difference into the fitted frame. */
+ * the HUD centre (768, 480); the target is drawn at its angular offset from
+ * the drive.  With live video the offset is projected through the camera FOV
+ * into the fitted frame; without video it uses the PAN (16.3 px/deg) and
+ * ELEVATION (17.15 px/deg) tape scales so it lines up with those tapes.  A
+ * target outside the view is pinned to the view edge in its direction. */
 static void draw_target_generator_box(const App *app, const TrackContext *ctx,
                                       cairo_t *cr) {
     const double rad = 3.14159265358979323846 / 180.0;
+    const HudTargetGenerator *target = &app->target_generator;
     double drive_pan, drive_tilt, target_pan, target_tilt, delta_pan, delta_tilt;
-    double fov_h, fov_v, fit, video_w, video_h, x, y, side;
-    if (!app->overlay_enabled[2] || !app->target_generator.valid ||
-        !app->have_diagnostics || !app->diagnostics.drive_valid ||
-        !app->frame_surface || ctx->source_w <= 0 || ctx->source_h <= 0)
-        return;
+    double x = 0.0, y = 0.0, side = 36.0;
+    double left = 0.0, top = 0.0, right = HUD_LOGICAL_WIDTH, bottom = HUD_LOGICAL_HEIGHT;
+    bool video = false;
+    char label[128];
+    if (!app->overlay_enabled[2] || !target->valid) return;
 
-    drive_display_deg(app, &drive_pan, &drive_tilt);
-    target_pan = app->target_generator.bearing_deg;
+    drive_display_deg(app, &drive_pan, &drive_tilt);   /* 0/0 without drive */
+    target_pan = target->bearing_deg;
     if (target_pan > 180.0) target_pan -= 360.0;
-    target_tilt = app->target_generator.elevation_deg;
+    target_tilt = target->elevation_deg;
     if (app->config->tracker.invert_pan_axis) target_pan = -target_pan;
     if (app->config->tracker.invert_tilt_axis) target_tilt = -target_tilt;
     delta_pan = remainder(target_pan - drive_pan, 360.0);
     delta_tilt = target_tilt - drive_tilt;
 
-    fov_h = display_fov_deg(ctx);
-    if (fov_h <= 0.0) fov_h = app->config->window.fov_horizontal;
-    if (!isfinite(fov_h) || fov_h <= 0.0 || fov_h >= 180.0) return;
-    fov_v = main_horizontal_to_vertical_fov_deg(fov_h,
-                 (MainResolution){ctx->source_w, ctx->source_h});
-    if (!isfinite(fov_v) || fov_v <= 0.0 ||
-        fabs(delta_pan) > fov_h / 2.0 || fabs(delta_tilt) > fov_v / 2.0)
-        return;
+    if (app->frame_surface && ctx->source_w > 0 && ctx->source_h > 0) {
+        double fov_h = display_fov_deg(ctx), fov_v;
+        if (fov_h <= 0.0) fov_h = app->config->window.fov_horizontal;
+        fov_v = isfinite(fov_h) && fov_h > 0.0 && fov_h < 180.0 ?
+            main_horizontal_to_vertical_fov_deg(fov_h,
+                (MainResolution){ctx->source_w, ctx->source_h}) : 0.0;
+        if (isfinite(fov_v) && fov_v > 0.0 && fov_v < 180.0 &&
+            fabs(delta_pan) < 89.0 && fabs(delta_tilt) < 89.0) {
+            const double fit = fmin(HUD_LOGICAL_WIDTH / ctx->source_w,
+                                    HUD_LOGICAL_HEIGHT / ctx->source_h);
+            const double video_w = ctx->source_w * fit, video_h = ctx->source_h * fit;
+            x = HUD_LOGICAL_WIDTH / 2.0 + video_w / 2.0 *
+                tan(delta_pan * rad) / tan(fov_h / 2.0 * rad);
+            y = HUD_LOGICAL_HEIGHT / 2.0 - video_h / 2.0 *
+                tan(delta_tilt * rad) / tan(fov_v / 2.0 * rad);
+            side = fmin(fmax(16.0, app->config->adsb.cue_box_width_px * fit),
+                        fmin(video_w, video_h));
+            left = (HUD_LOGICAL_WIDTH - video_w) / 2.0;
+            top = (HUD_LOGICAL_HEIGHT - video_h) / 2.0;
+            right = left + video_w;
+            bottom = top + video_h;
+            video = true;
+        }
+    }
+    if (!video) {
+        x = 768.0 + delta_pan * 16.3;
+        y = 480.0 - delta_tilt * 17.15;
+        side = 36.0;
+        left = 230.0;  top = 144.0;  right = 1306.0;  bottom = 816.0;
+    }
+    /* Keep the marker inside the view, pinned to the edge when off-view. */
+    x = fmin(fmax(x, left + side / 2.0 + 2.0), right - side / 2.0 - 2.0);
+    y = fmin(fmax(y, top + side / 2.0 + 2.0), bottom - side / 2.0 - 2.0);
 
-    fit = fmin(HUD_LOGICAL_WIDTH / ctx->source_w,
-               HUD_LOGICAL_HEIGHT / ctx->source_h);
-    video_w = ctx->source_w * fit;
-    video_h = ctx->source_h * fit;
-    x = HUD_LOGICAL_WIDTH / 2.0 + video_w / 2.0 *
-        tan(delta_pan * rad) / tan(fov_h / 2.0 * rad);
-    y = HUD_LOGICAL_HEIGHT / 2.0 - video_h / 2.0 *
-        tan(delta_tilt * rad) / tan(fov_v / 2.0 * rad);
-    side = fmax(16.0, app->config->adsb.cue_box_width_px * fit);
-    side = fmin(side, fmin(video_w, video_h));
     cairo_save(cr);
-    cairo_rectangle(cr, (HUD_LOGICAL_WIDTH - video_w) / 2.0,
-                       (HUD_LOGICAL_HEIGHT - video_h) / 2.0, video_w, video_h);
-    cairo_clip(cr);
-    cairo_set_source_rgba(cr, 0.0, 0.95, 1.0, 0.9);
+    cairo_set_source_rgba(cr, 0.0, 0.95, 1.0, 0.95);
     cairo_set_line_width(cr, 2.5);
-    cairo_rectangle(cr, x - side / 2.0, y - side / 2.0, side, side);
-    cairo_stroke(cr);
+    draw_target_brackets(cr, x, y, side);
+    {
+        const double shown_pan = target->bearing_deg > 180.0 ?
+                                 target->bearing_deg - 360.0 : target->bearing_deg;
+        PangoLayout *layout = pango_cairo_create_layout(cr);
+        PangoFontDescription *font = pango_font_description_new();
+        int tw, th;
+        double tx, ty;
+        g_snprintf(label, sizeof(label), "%s  PAN %.1f  TILT %.1f  %.0f m",
+                   target->target_id, shown_pan, target->elevation_deg, target->range_m);
+        pango_font_description_set_family(font, "Inter");
+        pango_font_description_set_absolute_size(font, 14 * PANGO_SCALE);
+        pango_font_description_set_weight(font, PANGO_WEIGHT_BOLD);
+        pango_layout_set_font_description(layout, font);
+        pango_font_description_free(font);
+        pango_layout_set_text(layout, label, -1);
+        pango_layout_get_pixel_size(layout, &tw, &th);
+        tx = x + side / 2.0 + 8.0;
+        if (tx + tw > right) tx = x - side / 2.0 - 8.0 - tw;
+        ty = y - th / 2.0;
+        cairo_move_to(cr, tx, ty);
+        pango_cairo_layout_path(cr, layout);
+        cairo_set_source_rgba(cr, 0, 0, 0, .55);
+        cairo_set_line_width(cr, 2.2);
+        cairo_stroke(cr);
+        cairo_move_to(cr, tx, ty);
+        cairo_set_source_rgb(cr, 0.0, 0.95, 1.0);
+        pango_cairo_show_layout(cr, layout);
+        g_object_unref(layout);
+    }
     cairo_restore(cr);
 }
 

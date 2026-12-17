@@ -1209,7 +1209,7 @@ static void reference_background(const HudScene *app, cairo_t *cr, int width, in
 /* ADS-B PPI scope (adsb_tracker render_ppi_overlay layout) on the artboard:
  * outer circle, range rings, north tick + "N", cross lines, aircraft dots
  * coloured by altitude, squawk labels and the status line, all at the
- * configured opacity.  The target generator marker uses the same geometry. */
+ * configured opacity. */
 static void ppi_grey(cairo_t *cr, double level, double alpha) {
     cairo_set_source_rgba(cr, level / 255.0, level / 255.0, level / 255.0, alpha);
 }
@@ -1258,28 +1258,9 @@ static void draw_ppi_layer(const AdsbPpiScene *ppi, const HudTargetGenerator *ta
         if (ppi->show_labels && blip->squawk[0])
             text(cr, blip->x + 9, blip->y - 9, 14, blip->squawk, .94, .94, .94, true, false, 0);
     }
-    if (target && target->valid && target->range_m / 1000.0 <= ppi->radius_km) {
-        const double theta = (target->bearing_deg - ppi->rotation_offset_deg) *
-                             3.141592653589793 / 180.0;
-        const double distance = target->range_m / 1000.0 * ppi->px_per_km;
-        const double x = cx + distance * sin(theta);
-        const double y = cy - distance * cos(theta);
-        char label[128];
-        cairo_set_source_rgb(cr, 0.0, 0.95, 1.0);
-        cairo_set_line_width(cr, 2.5);
-        cairo_move_to(cr, x, y - 10);
-        cairo_line_to(cr, x + 10, y);
-        cairo_line_to(cr, x, y + 10);
-        cairo_line_to(cr, x - 10, y);
-        cairo_close_path(cr);
-        cairo_stroke(cr);
-        const double pan = target->bearing_deg > 180.0 ?
-                           target->bearing_deg - 360.0 : target->bearing_deg;
-        g_snprintf(label, sizeof(label), "%s  PAN %.1f  TILT %.1f  %.0f m",
-                   target->target_id, pan, target->elevation_deg,
-                   target->range_m);
-        text(cr, x + 14, y - 12, 14, label, 0.0, .95, 1.0, true, false, 0);
-    }
+    /* The target generator marker is drawn relative to the drive boresight
+     * by gui_tracking.c (draw_target_generator_box), not on the PPI. */
+    (void)target;
     text(cr, 10, HUD_LOGICAL_HEIGHT - 12 - 14, 13, ppi->info, .78, .78, .78, false, true, 0);
     cairo_pop_group_to_source(cr);
     cairo_paint_with_alpha(cr, a);
