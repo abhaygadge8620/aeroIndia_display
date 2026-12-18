@@ -816,7 +816,7 @@ LOAD /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
                 0x000000000000bda0                cv::VideoCapture::open(int, int)
                 0x000000000000bdb0                strtod@@GLIBC_2.2.5
 
-.text           0x000000000000bdc0    0x65278
+.text           0x000000000000bdc0    0x65268
  *(.text.unlikely .text.*_unlikely .text.unlikely.*)
  .text.unlikely
                 0x000000000000bdc0      0x3dc build/libmain-display.a(video_capture_opencv.o)
@@ -868,7 +868,7 @@ LOAD /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
  .text          0x0000000000017fb0      0xbff build/window_manager.o
                 0x0000000000018630                gtk_window_manager_run
  *fill*         0x0000000000018baf        0x1 
- .text          0x0000000000018bb0     0x2d25 build/gui_tracking.o
+ .text          0x0000000000018bb0     0x2d15 build/gui_tracking.o
                 0x0000000000019570                gui_tracking_init
                 0x0000000000019670                gui_tracking_dispose
                 0x0000000000019710                gui_tracking_poll
@@ -879,858 +879,858 @@ LOAD /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
                 0x0000000000019c50                gui_tracking_remote_active
                 0x0000000000019d20                gui_tracking_pointer
                 0x000000000001a3b0                gui_tracking_draw
-                0x000000000001b2a0                gui_tracking_cce_update
-                0x000000000001b3a0                gui_tracking_bottom_strip
-                0x000000000001b680                gui_tracking_left_panel
-                0x000000000001b870                gui_tracking_notice
-                0x000000000001b8c0                gui_tracking_set_notice
- *fill*         0x000000000001b8d5        0xb 
- .text          0x000000000001b8e0     0x1281 build/hud_overlays.o
-                0x000000000001c270                hud_overlays_create
-                0x000000000001c400                hud_overlays_destroy
-                0x000000000001c430                hud_overlays_set_camera_fov
-                0x000000000001c470                hud_overlays_clamp_point
-                0x000000000001c4f0                hud_overlays_point_to_remote
-                0x000000000001c5c0                hud_overlays_draw_tracker
-                0x000000000001c750                hud_overlays_tracker_publish
-                0x000000000001c800                hud_overlays_slip_text
-                0x000000000001c850                hud_overlays_draw_static
-                0x000000000001c9e0                hud_overlays_draw_selection
- *fill*         0x000000000001cb61        0xf 
- .text          0x000000000001cb70     0x6a90 build/libmain-display.a(adsb_tracker.o)
-                0x0000000000020de0                AdsbTrackerModule_now
-                0x0000000000020e50                AdsbTracker_baro_to_geo_height_m
-                0x0000000000020e90                AdsbTrackerModule_init
-                0x0000000000021060                AdsbTrackerModule_init_default
-                0x0000000000021090                AdsbTrackerModule_set_geometry_mode
-                0x0000000000021170                AdsbTrackerModule_configure_altitude_shim
-                0x0000000000021290                AdsbTrackerModule_configure_display_smoothing
-                0x0000000000021380                AdsbTrackerModule_set_own_gps
-                0x0000000000021480                AdsbTrackerModule_start
-                0x00000000000216a0                AdsbTrackerModule_stop
-                0x0000000000021750                AdsbTrackerModule_destroy
-                0x0000000000021810                AdsbTrackerModule_ingest_line
-                0x0000000000021930                AdsbTrackerModule_ingest_datagram
-                0x0000000000021a30                AdsbTrackerModule_purge_stale
-                0x0000000000021b10                AdsbTrackerModule_get_diagnostics
-                0x0000000000021c00                AdsbTrackerModule_get_snapshot_at
-                0x00000000000223a0                AdsbTrackerModule_get_snapshot
-                0x00000000000223c0                AdsbSnapshot_destroy
-                0x00000000000223e0                AdsbPpiConfig_default
-                0x0000000000022480                AdsbTrackerModule_configure_ppi
-                0x0000000000022600                AdsbTrackerModule_get_ppi_config
-                0x0000000000022690                AdsbTrackerModule_set_overlay_callback
-                0x0000000000022700                AdsbPpiScene_destroy
-                0x0000000000022760                AdsbTrackerModule_build_ppi_scene
-                0x00000000000230d0                AdsbTrackerModule_render_ppi_overlay
- .text          0x0000000000023600      0x89b build/libmain-display.a(bgr_draw.o)
-                0x0000000000023600                bgr_canvas_valid
-                0x0000000000023630                bgr_set_pixel
-                0x0000000000023670                bgr_fill_rect
-                0x0000000000023710                bgr_darken_rect
-                0x00000000000237e0                bgr_line
-                0x0000000000023930                bgr_circle
-                0x0000000000023a60                bgr_fill_circle
-                0x0000000000023b00                bgr_text_width
-                0x0000000000023b50                bgr_text
-                0x0000000000023c80                bgr_text_outlined
-                0x0000000000023d50                bgr_blend
- *fill*         0x0000000000023e9b        0x5 
- .text          0x0000000000023ea0     0x77b6 build/libmain-display.a(config_loader.o)
-                0x0000000000025420                app_config_current
-                0x0000000000025440                app_config_path
-                0x00000000000255c0                app_resource_path
-                0x0000000000025860                app_settings_init
-                0x00000000000258e0                gui_settings_init
-                0x0000000000025a30                window_settings_init
-                0x0000000000025ba0                tracker_settings_init
-                0x0000000000025c60                video_settings_init
-                0x0000000000025dc0                missile_settings_init
-                0x0000000000025ec0                camera_telemetry_settings_init
-                0x0000000000025f70                camera_geometry_settings_init
-                0x0000000000025f90                spot_light_settings_init
-                0x0000000000025fe0                drive_telemetry_settings_init
-                0x0000000000026090                imu_telemetry_settings_init
-                0x0000000000026140                imu_hud_row_settings_init
-                0x00000000000261a0                imu_hud_section_settings_init
-                0x00000000000262f0                imu_hud_settings_init
-                0x0000000000026420                nav_override_settings_init
-                0x0000000000026450                external_track_settings_init
-                0x0000000000026510                tracker_output_settings_init
-                0x0000000000026670                adsb_settings_init
-                0x00000000000267d0                radar_settings_init
-                0x00000000000268b0                panel_io_settings_init
-                0x0000000000026960                tracker_telemetry_publish_settings_init
-                0x0000000000026a00                manual_track_settings_init
-                0x0000000000026a10                wcs_status_receive_settings_init
-                0x0000000000026ad0                cce_status_receive_settings_init
-                0x0000000000026b90                joystick_drop_settings_init
-                0x0000000000026c50                ulm_settings_init
-                0x0000000000026c60                astropy_settings_init
-                0x0000000000026c80                logging_settings_init
-                0x0000000000026d20                diagnostics_settings_init
-                0x0000000000026dd0                app_config_init
-                0x00000000000273b0                parse_optional_float
-                0x00000000000275a0                load_app_config
-                0x000000000002a180                app_config_validate
- *fill*         0x000000000002b656        0xa 
- .text          0x000000000002b660      0x4f4 build/libmain-display.a(external_track_sender.o)
-                0x000000000002b7d0                ExternalTrackCommandSender_init
-                0x000000000002b9b0                ExternalTrackCommandSender_close
-                0x000000000002ba10                ExternalTrackCommandSender_send_start
-                0x000000000002bae0                ExternalTrackCommandSender_send_drop
- *fill*         0x000000000002bb54        0xc 
- .text          0x000000000002bb60     0x2ef1 build/libmain-display.a(ipc_Channels.o)
-                0x000000000002cf30                ipc_json_new_null
-                0x000000000002cf50                ipc_json_new_boolean
-                0x000000000002cf80                ipc_json_new_number
-                0x000000000002cff0                ipc_json_new_string_n
-                0x000000000002d080                ipc_json_new_string
-                0x000000000002d0b0                ipc_json_new_array
-                0x000000000002d0e0                ipc_json_new_object
-                0x000000000002d110                ipc_json_free
-                0x000000000002d360                ipc_json_array_append
-                0x000000000002db70                ipc_json_object_set
-                0x000000000002dbb0                ipc_json_object_set_n
-                0x000000000002dbe0                ipc_json_dumps
-                0x000000000002dc80                ipc_json_string_free
-                0x000000000002dc90                ipc_json_loads
-                0x000000000002de70                ipc_channel_init
-                0x000000000002e250                ipc_channel_last_error
-                0x000000000002e270                ipc_channel_create_publisher
-                0x000000000002e290                ipc_channel_create_publisher_default
-                0x000000000002e2b0                ipc_channel_create_subscriber
-                0x000000000002e2d0                ipc_channel_create_subscriber_default
-                0x000000000002e2f0                ipc_channel_create_push
-                0x000000000002e310                ipc_channel_create_push_default
-                0x000000000002e330                ipc_channel_create_pull
-                0x000000000002e350                ipc_channel_create_pull_default
-                0x000000000002e370                ipc_socket_close
-                0x000000000002e3d0                ipc_channel_close
-                0x000000000002e450                ipc_channel_send_json
-                0x000000000002e600                ipc_channel_receive_json
-                0x000000000002ea10                ipc_receive_result_clear
- *fill*         0x000000000002ea51        0xf 
- .text          0x000000000002ea60     0xa151 build/libmain-display.a(main_runtime.o)
-                0x0000000000030b60                main_source_retry_backoff_sec
-                0x0000000000030b80                main_key_is_f1
-                0x0000000000030ba0                main_key_is_f3
-                0x0000000000030bc0                main_key_is_menu
-                0x0000000000030be0                main_resolve_active_camera_key
-                0x0000000000030ef0                main_track_cam_id_to_camera_key
-                0x0000000000030f30                main_camera_key_to_track_cam_id
-                0x0000000000030fa0                main_resolve_manual_track_cam_id
-                0x0000000000030fc0                main_resolve_effective_camera_key
-                0x0000000000031070                main_resolve_coordinate_camera_key
-                0x0000000000031130                main_resolve_tracker_camera_key_for_source
-                0x00000000000311f0                main_get_active_camera_fov_deg
-                0x00000000000312b0                main_get_display_fov_deg
-                0x00000000000313d0                main_get_reticle_center_for_camera
-                0x00000000000314b0                main_get_remote_resolution_from_reticle
-                0x0000000000031570                main_get_display_source_resolution
-                0x00000000000315c0                main_get_display_source_label
-                0x00000000000317e0                main_is_rtsp_source
-                0x0000000000031860                main_camera_key_to_display_name
-                0x00000000000318e0                main_get_coordinate_resolution
-                0x0000000000031980                main_make_source_key
-                0x0000000000031c10                main_video_open_options
-                0x0000000000031d90                main_configure_opencv_ui_backend
-                0x0000000000031fc0                main_open_video_source
-                0x00000000000320c0                main_horizontal_to_vertical_fov_deg
-                0x0000000000032150                main_project_adsb_target_to_frame
-                0x0000000000032470                main_build_adsb_cues
-                0x0000000000032ac0                main_format_tracker_mode
-                0x0000000000032ae0                main_format_tracker_type
-                0x0000000000032b20                main_first_numeric_path
-                0x0000000000032bd0                main_value_free
-                0x0000000000032c00                main_apply_nav_override
-                0x0000000000032e20                main_format_imu_hud_value
-                0x00000000000331c0                main_build_imu_hud_section
-                0x0000000000033700                main_build_cce_statuses
-                0x0000000000033720                main_should_start_bcu_puncture_timer
-                0x0000000000033830                main_articles_activated_from_avl
-                0x00000000000339b0                main_get_camera_offset_mm
-                0x0000000000033ab0                main_get_spotlight_offset_mm
-                0x0000000000033b90                main_get_selected_article_reticle_offset_mm
-                0x0000000000033ca0                main_panel_input_active
-                0x0000000000033d40                main_panel_skr_tgt_spd
-                0x0000000000033d90                main_panel_skr_chase
-                0x0000000000033de0                main_panel_skr_heat_fil
-                0x0000000000033e10                main_panel_engagement_status
-                0x0000000000033e40                main_panel_launch_status
-                0x0000000000033e70                main_engagement_status_from_cce
-                0x0000000000033fc0                main_wcs_link_state_ok
-                0x0000000000034180                main_tracking_status_from_wcs
-                0x0000000000034250                main_resolved_tracking_status_from_wcs
-                0x00000000000343b0                main_wcs_status_link_ok
-                0x00000000000343c0                main_wcs_drive_tracking_active
-                0x0000000000034430                main_free_video_unavailable_frame
-                0x0000000000034470                main_build_video_unavailable_frame
-                0x0000000000034a40                main_run_runtime_backend
-                0x0000000000034c40                main_format_detection_mode
-                0x0000000000034cc0                main_link_state_name
-                0x0000000000034d30                main_services_poll
-                0x0000000000034ff0                main_services_snapshot
-                0x0000000000036d10                main_services_select_video_source
-                0x0000000000036d90                main_services_panel_input_pressed
-                0x0000000000036e10                main_services_pulse_panel_led
-                0x0000000000036e40                main_services_acquire_frame
-                0x0000000000036e70                main_services_video_sources
-                0x0000000000036f50                main_services_adsb_ppi_scene
-                0x0000000000036fb0                main_services_video_source_is_local
-                0x0000000000037060                main_services_video_source_path
-                0x0000000000037110                main_services_camera_tracker
-                0x00000000000372a0                main_services_stop
-                0x0000000000037750                main_services_start
-                0x0000000000037f40                main_services_create
-                0x0000000000038ba0                main_services_destroy
- *fill*         0x0000000000038bb1        0xf 
- .text          0x0000000000038bc0     0xa15d build/libmain-display.a(multicast_telemetry.o)
-                0x000000000003b560                mt_json_free
-                0x0000000000040920                mt_json_stringify
-                0x00000000000409b0                mt_telemetry_snapshot_init
-                0x00000000000409d0                mt_drive_axis_state_snapshot_init
-                0x0000000000040a00                mt_tracker_snapshot_init
-                0x0000000000040a20                mt_tracker_snapshot_free
-                0x0000000000040a40                mt_wcs_snapshot_free
-                0x0000000000040a60                mt_cce_snapshot_free
-                0x0000000000040a80                mt_drive_process_datagram
-                0x0000000000040ae0                mt_drive_init
-                0x0000000000040be0                mt_drive_start
-                0x0000000000040c00                mt_drive_stop
-                0x0000000000040c20                mt_drive_get_snapshot
-                0x0000000000040c90                mt_drive_get_axis_states
-                0x0000000000040da0                mt_drive_axis_state_as_json
-                0x0000000000040e40                mt_drive_dispose
-                0x0000000000040f90                mt_drive_is_fresh
-                0x0000000000041060                mt_drive_get_stats
-                0x0000000000041240                mt_camera_process_datagram
-                0x0000000000041360                mt_camera_init
-                0x00000000000414a0                mt_camera_start
-                0x00000000000414c0                mt_camera_stop
-                0x00000000000414e0                mt_camera_get_snapshot
-                0x00000000000416e0                mt_camera_dispose
-                0x0000000000041730                mt_camera_is_fresh
-                0x0000000000041820                mt_camera_get_stats
-                0x0000000000041a00                mt_imu_process_datagram
-                0x0000000000041a60                mt_imu_init
-                0x0000000000041c10                mt_imu_start
-                0x0000000000041c30                mt_imu_stop
-                0x0000000000041c50                mt_imu_get_snapshot_ex
-                0x0000000000041d80                mt_imu_get_snapshot
-                0x0000000000041d90                mt_imu_dispose
-                0x0000000000041de0                mt_imu_is_fresh
-                0x0000000000041eb0                mt_imu_get_stats
-                0x0000000000042090                mt_wcs_snapshot_init
-                0x00000000000420b0                mt_wcs_snapshot_is_fresh
-                0x0000000000042100                mt_wcs_process_datagram
-                0x0000000000042120                mt_wcs_init
-                0x0000000000042220                mt_wcs_start
-                0x00000000000422a0                mt_wcs_stop
-                0x0000000000042300                mt_wcs_get_snapshot
-                0x0000000000042520                mt_wcs_is_link_ok
-                0x00000000000425b0                mt_wcs_dispose
-                0x0000000000042630                mt_cce_snapshot_init
-                0x0000000000042650                mt_cce_snapshot_is_fresh
-                0x00000000000426a0                mt_cce_process_datagram
-                0x00000000000426c0                mt_cce_init
-                0x00000000000427b0                mt_cce_start
-                0x0000000000042830                mt_cce_stop
-                0x0000000000042890                mt_cce_get_snapshot
-                0x0000000000042a50                mt_cce_is_link_ok
-                0x0000000000042ae0                mt_cce_dispose
-                0x0000000000042b60                mt_cce_tier_as_json
-                0x0000000000042bc0                mt_now_ms
-                0x0000000000042bd0                mt_monotonic_ms
-                0x0000000000042c40                mt_updated_ms_is_fresh
-                0x0000000000042cb0                mt_json_object_get
-                0x0000000000042cc0                mt_json_as_double
- *fill*         0x0000000000042d1d        0x3 
- .text          0x0000000000042d20     0x4447 build/libmain-display.a(panel_io.o)
-                0x00000000000454e0                PanelIoController_init
-                0x00000000000457d0                PanelIoController_init_default
-                0x0000000000045800                PanelIoController_start
-                0x0000000000045d70                PanelIoController_stop
-                0x0000000000045e30                PanelIoController_destroy
-                0x0000000000045f90                PanelIoController_input_value
-                0x0000000000046030                PanelIoController_snapshot
-                0x0000000000046200                PanelSnapshot_destroy
-                0x0000000000046300                PanelSnapshot_get_by_id
-                0x0000000000046340                PanelSnapshot_get_by_name
-                0x0000000000046480                PanelIoController_set_led
-                0x0000000000046af0                PanelIoController_pulse_led
-                0x0000000000046c30                PanelIoController_now_ms
-                0x0000000000046ca0                PanelIoController_ingest_datagram
-                0x0000000000046ce0                PanelIoController_age_ms
-                0x0000000000046d50                PanelIoController_is_connected
-                0x0000000000046de0                PanelIoController_get_stats
-                0x0000000000046fe0                PanelIoController_reset_stats
-                0x0000000000047070                PanelIoController_last_error
- *fill*         0x0000000000047167        0x9 
- .text          0x0000000000047170     0x696c build/libmain-display.a(radar_tracker.o)
-                0x000000000004b9c0                RadarTrackerModule_init
-                0x000000000004bcf0                RadarTrackerModule_init_default
-                0x000000000004bd40                RadarTrackerModule_start
-                0x000000000004be00                RadarTrackerModule_stop
-                0x000000000004bea0                RadarTrackerModule_destroy
-                0x000000000004bfe0                RadarTrackerModule_set_own_gps
-                0x000000000004c0b0                RadarTrackerModule_configure_display_smoothing
-                0x000000000004c1a0                RadarTrackerModule_ingest_payload
-                0x000000000004c2d0                RadarTrackerModule_purge_stale
-                0x000000000004c3b0                RadarTrackerModule_get_rx_stats
-                0x000000000004c500                RadarTrackerModule_is_fresh
-                0x000000000004c650                RadarTrackerModule_get_snapshot_at
-                0x000000000004ce60                RadarTrackerModule_get_snapshot
-                0x000000000004cee0                RadarSnapshot_destroy
-                0x000000000004cf00                RadarSnapshot_to_json
- *fill*         0x000000000004dadc        0x4 
- .text          0x000000000004dae0      0x573 build/libmain-display.a(target_velocity_estimator.o)
-                0x000000000004dd20                target_velocity_estimator_init
-                0x000000000004dd80                target_velocity_estimator_init_default
-                0x000000000004ddc0                target_velocity_estimator_reset
-                0x000000000004ddf0                target_velocity_estimator_destroy
-                0x000000000004de40                target_velocity_estimator_update
- *fill*         0x000000000004e053        0xd 
- .text          0x000000000004e060      0xef0 build/libmain-display.a(tracker_motion_estimator.o)
-                0x000000000004e4a0                tracker_motion_estimator_init
-                0x000000000004e5e0                tracker_motion_estimator_init_default
-                0x000000000004e6b0                tracker_motion_estimator_reset
-                0x000000000004e710                tracker_motion_estimator_destroy
-                0x000000000004e770                tracker_motion_estimator_update
- .text          0x000000000004ef50      0xb4b build/libmain-display.a(tracker_publish.o)
-                0x000000000004f2e0                tracker_publish_process
-                0x000000000004f5f0                tracker_publish_get_stats
-                0x000000000004f660                tracker_publish_destroy
-                0x000000000004f720                tracker_publish_create
- *fill*         0x000000000004fa9b        0x5 
- .text          0x000000000004faa0     0x5299 build/libmain-display.a(video_manager.o)
-                0x0000000000051a00                video_manager_init
-                0x0000000000052650                video_manager_read_frame
-                0x0000000000052960                video_manager_read_frame_with_metadata
-                0x00000000000529f0                video_frame_result_destroy
-                0x0000000000052a30                video_manager_detach_capture
-                0x0000000000052aa0                video_manager_release_detached_capture
-                0x0000000000052ad0                video_manager_release
-                0x0000000000054120                video_manager_get_resolution
-                0x0000000000054160                video_manager_last_error
-                0x0000000000054180                vm_shared_frame_ref
-                0x00000000000541a0                vm_shared_frame_unref
-                0x00000000000541e0                video_session_state_name
-                0x0000000000054250                video_session_options_init
-                0x00000000000542a0                video_session_init
-                0x0000000000054570                video_session_set_sources
-                0x00000000000546c0                video_session_start
-                0x00000000000547d0                video_session_select
-                0x0000000000054890                video_session_acquire_frame
-                0x00000000000548f0                video_session_get_status
-                0x0000000000054ad0                video_session_stop
-                0x0000000000054ca0                video_session_destroy
- *fill*         0x0000000000054d39        0x7 
- .text          0x0000000000054d40     0x2aa2 build/libmain-display.a(video_sources.o)
-                0x0000000000055a00                video_sources_normalize_config_target
-                0x0000000000055b80                video_sources_load_configured
-                0x0000000000055d70                video_sources_default_prefers_internal
-                0x0000000000055df0                video_sources_configured_source_key
-                0x0000000000055eb0                video_sources_configured_source_keys
-                0x0000000000056030                video_sources_scan_local
-                0x0000000000056960                video_sources_merge_local
-                0x0000000000056ca0                video_sources_resolve_default_index
-                0x0000000000056ea0                video_sources_scanner_init
-                0x0000000000056fe0                video_sources_scanner_start
-                0x00000000000570d0                video_sources_scanner_poll
-                0x00000000000572c0                video_sources_scanner_dispose
-                0x0000000000057320                video_sources_build_list
-                0x0000000000057580                video_sources_kind_name
-                0x0000000000057600                video_sources_describe
-                0x0000000000057620                video_sources_validate
- *fill*         0x00000000000577e2        0xe 
- .text          0x00000000000577f0     0x1bac build/libmain-display.a(video_capture_opencv.o)
-                0x00000000000582c0                video_manager_opencv_backend
-                0x0000000000058390                video_sources_opencv_backend
- *fill*         0x000000000005939c        0x4 
+                0x000000000001b290                gui_tracking_cce_update
+                0x000000000001b390                gui_tracking_bottom_strip
+                0x000000000001b670                gui_tracking_left_panel
+                0x000000000001b860                gui_tracking_notice
+                0x000000000001b8b0                gui_tracking_set_notice
+ *fill*         0x000000000001b8c5        0xb 
+ .text          0x000000000001b8d0     0x1281 build/hud_overlays.o
+                0x000000000001c260                hud_overlays_create
+                0x000000000001c3f0                hud_overlays_destroy
+                0x000000000001c420                hud_overlays_set_camera_fov
+                0x000000000001c460                hud_overlays_clamp_point
+                0x000000000001c4e0                hud_overlays_point_to_remote
+                0x000000000001c5b0                hud_overlays_draw_tracker
+                0x000000000001c740                hud_overlays_tracker_publish
+                0x000000000001c7f0                hud_overlays_slip_text
+                0x000000000001c840                hud_overlays_draw_static
+                0x000000000001c9d0                hud_overlays_draw_selection
+ *fill*         0x000000000001cb51        0xf 
+ .text          0x000000000001cb60     0x6a90 build/libmain-display.a(adsb_tracker.o)
+                0x0000000000020dd0                AdsbTrackerModule_now
+                0x0000000000020e40                AdsbTracker_baro_to_geo_height_m
+                0x0000000000020e80                AdsbTrackerModule_init
+                0x0000000000021050                AdsbTrackerModule_init_default
+                0x0000000000021080                AdsbTrackerModule_set_geometry_mode
+                0x0000000000021160                AdsbTrackerModule_configure_altitude_shim
+                0x0000000000021280                AdsbTrackerModule_configure_display_smoothing
+                0x0000000000021370                AdsbTrackerModule_set_own_gps
+                0x0000000000021470                AdsbTrackerModule_start
+                0x0000000000021690                AdsbTrackerModule_stop
+                0x0000000000021740                AdsbTrackerModule_destroy
+                0x0000000000021800                AdsbTrackerModule_ingest_line
+                0x0000000000021920                AdsbTrackerModule_ingest_datagram
+                0x0000000000021a20                AdsbTrackerModule_purge_stale
+                0x0000000000021b00                AdsbTrackerModule_get_diagnostics
+                0x0000000000021bf0                AdsbTrackerModule_get_snapshot_at
+                0x0000000000022390                AdsbTrackerModule_get_snapshot
+                0x00000000000223b0                AdsbSnapshot_destroy
+                0x00000000000223d0                AdsbPpiConfig_default
+                0x0000000000022470                AdsbTrackerModule_configure_ppi
+                0x00000000000225f0                AdsbTrackerModule_get_ppi_config
+                0x0000000000022680                AdsbTrackerModule_set_overlay_callback
+                0x00000000000226f0                AdsbPpiScene_destroy
+                0x0000000000022750                AdsbTrackerModule_build_ppi_scene
+                0x00000000000230c0                AdsbTrackerModule_render_ppi_overlay
+ .text          0x00000000000235f0      0x89b build/libmain-display.a(bgr_draw.o)
+                0x00000000000235f0                bgr_canvas_valid
+                0x0000000000023620                bgr_set_pixel
+                0x0000000000023660                bgr_fill_rect
+                0x0000000000023700                bgr_darken_rect
+                0x00000000000237d0                bgr_line
+                0x0000000000023920                bgr_circle
+                0x0000000000023a50                bgr_fill_circle
+                0x0000000000023af0                bgr_text_width
+                0x0000000000023b40                bgr_text
+                0x0000000000023c70                bgr_text_outlined
+                0x0000000000023d40                bgr_blend
+ *fill*         0x0000000000023e8b        0x5 
+ .text          0x0000000000023e90     0x77b6 build/libmain-display.a(config_loader.o)
+                0x0000000000025410                app_config_current
+                0x0000000000025430                app_config_path
+                0x00000000000255b0                app_resource_path
+                0x0000000000025850                app_settings_init
+                0x00000000000258d0                gui_settings_init
+                0x0000000000025a20                window_settings_init
+                0x0000000000025b90                tracker_settings_init
+                0x0000000000025c50                video_settings_init
+                0x0000000000025db0                missile_settings_init
+                0x0000000000025eb0                camera_telemetry_settings_init
+                0x0000000000025f60                camera_geometry_settings_init
+                0x0000000000025f80                spot_light_settings_init
+                0x0000000000025fd0                drive_telemetry_settings_init
+                0x0000000000026080                imu_telemetry_settings_init
+                0x0000000000026130                imu_hud_row_settings_init
+                0x0000000000026190                imu_hud_section_settings_init
+                0x00000000000262e0                imu_hud_settings_init
+                0x0000000000026410                nav_override_settings_init
+                0x0000000000026440                external_track_settings_init
+                0x0000000000026500                tracker_output_settings_init
+                0x0000000000026660                adsb_settings_init
+                0x00000000000267c0                radar_settings_init
+                0x00000000000268a0                panel_io_settings_init
+                0x0000000000026950                tracker_telemetry_publish_settings_init
+                0x00000000000269f0                manual_track_settings_init
+                0x0000000000026a00                wcs_status_receive_settings_init
+                0x0000000000026ac0                cce_status_receive_settings_init
+                0x0000000000026b80                joystick_drop_settings_init
+                0x0000000000026c40                ulm_settings_init
+                0x0000000000026c50                astropy_settings_init
+                0x0000000000026c70                logging_settings_init
+                0x0000000000026d10                diagnostics_settings_init
+                0x0000000000026dc0                app_config_init
+                0x00000000000273a0                parse_optional_float
+                0x0000000000027590                load_app_config
+                0x000000000002a170                app_config_validate
+ *fill*         0x000000000002b646        0xa 
+ .text          0x000000000002b650      0x4f4 build/libmain-display.a(external_track_sender.o)
+                0x000000000002b7c0                ExternalTrackCommandSender_init
+                0x000000000002b9a0                ExternalTrackCommandSender_close
+                0x000000000002ba00                ExternalTrackCommandSender_send_start
+                0x000000000002bad0                ExternalTrackCommandSender_send_drop
+ *fill*         0x000000000002bb44        0xc 
+ .text          0x000000000002bb50     0x2ef1 build/libmain-display.a(ipc_Channels.o)
+                0x000000000002cf20                ipc_json_new_null
+                0x000000000002cf40                ipc_json_new_boolean
+                0x000000000002cf70                ipc_json_new_number
+                0x000000000002cfe0                ipc_json_new_string_n
+                0x000000000002d070                ipc_json_new_string
+                0x000000000002d0a0                ipc_json_new_array
+                0x000000000002d0d0                ipc_json_new_object
+                0x000000000002d100                ipc_json_free
+                0x000000000002d350                ipc_json_array_append
+                0x000000000002db60                ipc_json_object_set
+                0x000000000002dba0                ipc_json_object_set_n
+                0x000000000002dbd0                ipc_json_dumps
+                0x000000000002dc70                ipc_json_string_free
+                0x000000000002dc80                ipc_json_loads
+                0x000000000002de60                ipc_channel_init
+                0x000000000002e240                ipc_channel_last_error
+                0x000000000002e260                ipc_channel_create_publisher
+                0x000000000002e280                ipc_channel_create_publisher_default
+                0x000000000002e2a0                ipc_channel_create_subscriber
+                0x000000000002e2c0                ipc_channel_create_subscriber_default
+                0x000000000002e2e0                ipc_channel_create_push
+                0x000000000002e300                ipc_channel_create_push_default
+                0x000000000002e320                ipc_channel_create_pull
+                0x000000000002e340                ipc_channel_create_pull_default
+                0x000000000002e360                ipc_socket_close
+                0x000000000002e3c0                ipc_channel_close
+                0x000000000002e440                ipc_channel_send_json
+                0x000000000002e5f0                ipc_channel_receive_json
+                0x000000000002ea00                ipc_receive_result_clear
+ *fill*         0x000000000002ea41        0xf 
+ .text          0x000000000002ea50     0xa151 build/libmain-display.a(main_runtime.o)
+                0x0000000000030b50                main_source_retry_backoff_sec
+                0x0000000000030b70                main_key_is_f1
+                0x0000000000030b90                main_key_is_f3
+                0x0000000000030bb0                main_key_is_menu
+                0x0000000000030bd0                main_resolve_active_camera_key
+                0x0000000000030ee0                main_track_cam_id_to_camera_key
+                0x0000000000030f20                main_camera_key_to_track_cam_id
+                0x0000000000030f90                main_resolve_manual_track_cam_id
+                0x0000000000030fb0                main_resolve_effective_camera_key
+                0x0000000000031060                main_resolve_coordinate_camera_key
+                0x0000000000031120                main_resolve_tracker_camera_key_for_source
+                0x00000000000311e0                main_get_active_camera_fov_deg
+                0x00000000000312a0                main_get_display_fov_deg
+                0x00000000000313c0                main_get_reticle_center_for_camera
+                0x00000000000314a0                main_get_remote_resolution_from_reticle
+                0x0000000000031560                main_get_display_source_resolution
+                0x00000000000315b0                main_get_display_source_label
+                0x00000000000317d0                main_is_rtsp_source
+                0x0000000000031850                main_camera_key_to_display_name
+                0x00000000000318d0                main_get_coordinate_resolution
+                0x0000000000031970                main_make_source_key
+                0x0000000000031c00                main_video_open_options
+                0x0000000000031d80                main_configure_opencv_ui_backend
+                0x0000000000031fb0                main_open_video_source
+                0x00000000000320b0                main_horizontal_to_vertical_fov_deg
+                0x0000000000032140                main_project_adsb_target_to_frame
+                0x0000000000032460                main_build_adsb_cues
+                0x0000000000032ab0                main_format_tracker_mode
+                0x0000000000032ad0                main_format_tracker_type
+                0x0000000000032b10                main_first_numeric_path
+                0x0000000000032bc0                main_value_free
+                0x0000000000032bf0                main_apply_nav_override
+                0x0000000000032e10                main_format_imu_hud_value
+                0x00000000000331b0                main_build_imu_hud_section
+                0x00000000000336f0                main_build_cce_statuses
+                0x0000000000033710                main_should_start_bcu_puncture_timer
+                0x0000000000033820                main_articles_activated_from_avl
+                0x00000000000339a0                main_get_camera_offset_mm
+                0x0000000000033aa0                main_get_spotlight_offset_mm
+                0x0000000000033b80                main_get_selected_article_reticle_offset_mm
+                0x0000000000033c90                main_panel_input_active
+                0x0000000000033d30                main_panel_skr_tgt_spd
+                0x0000000000033d80                main_panel_skr_chase
+                0x0000000000033dd0                main_panel_skr_heat_fil
+                0x0000000000033e00                main_panel_engagement_status
+                0x0000000000033e30                main_panel_launch_status
+                0x0000000000033e60                main_engagement_status_from_cce
+                0x0000000000033fb0                main_wcs_link_state_ok
+                0x0000000000034170                main_tracking_status_from_wcs
+                0x0000000000034240                main_resolved_tracking_status_from_wcs
+                0x00000000000343a0                main_wcs_status_link_ok
+                0x00000000000343b0                main_wcs_drive_tracking_active
+                0x0000000000034420                main_free_video_unavailable_frame
+                0x0000000000034460                main_build_video_unavailable_frame
+                0x0000000000034a30                main_run_runtime_backend
+                0x0000000000034c30                main_format_detection_mode
+                0x0000000000034cb0                main_link_state_name
+                0x0000000000034d20                main_services_poll
+                0x0000000000034fe0                main_services_snapshot
+                0x0000000000036d00                main_services_select_video_source
+                0x0000000000036d80                main_services_panel_input_pressed
+                0x0000000000036e00                main_services_pulse_panel_led
+                0x0000000000036e30                main_services_acquire_frame
+                0x0000000000036e60                main_services_video_sources
+                0x0000000000036f40                main_services_adsb_ppi_scene
+                0x0000000000036fa0                main_services_video_source_is_local
+                0x0000000000037050                main_services_video_source_path
+                0x0000000000037100                main_services_camera_tracker
+                0x0000000000037290                main_services_stop
+                0x0000000000037740                main_services_start
+                0x0000000000037f30                main_services_create
+                0x0000000000038b90                main_services_destroy
+ *fill*         0x0000000000038ba1        0xf 
+ .text          0x0000000000038bb0     0xa15d build/libmain-display.a(multicast_telemetry.o)
+                0x000000000003b550                mt_json_free
+                0x0000000000040910                mt_json_stringify
+                0x00000000000409a0                mt_telemetry_snapshot_init
+                0x00000000000409c0                mt_drive_axis_state_snapshot_init
+                0x00000000000409f0                mt_tracker_snapshot_init
+                0x0000000000040a10                mt_tracker_snapshot_free
+                0x0000000000040a30                mt_wcs_snapshot_free
+                0x0000000000040a50                mt_cce_snapshot_free
+                0x0000000000040a70                mt_drive_process_datagram
+                0x0000000000040ad0                mt_drive_init
+                0x0000000000040bd0                mt_drive_start
+                0x0000000000040bf0                mt_drive_stop
+                0x0000000000040c10                mt_drive_get_snapshot
+                0x0000000000040c80                mt_drive_get_axis_states
+                0x0000000000040d90                mt_drive_axis_state_as_json
+                0x0000000000040e30                mt_drive_dispose
+                0x0000000000040f80                mt_drive_is_fresh
+                0x0000000000041050                mt_drive_get_stats
+                0x0000000000041230                mt_camera_process_datagram
+                0x0000000000041350                mt_camera_init
+                0x0000000000041490                mt_camera_start
+                0x00000000000414b0                mt_camera_stop
+                0x00000000000414d0                mt_camera_get_snapshot
+                0x00000000000416d0                mt_camera_dispose
+                0x0000000000041720                mt_camera_is_fresh
+                0x0000000000041810                mt_camera_get_stats
+                0x00000000000419f0                mt_imu_process_datagram
+                0x0000000000041a50                mt_imu_init
+                0x0000000000041c00                mt_imu_start
+                0x0000000000041c20                mt_imu_stop
+                0x0000000000041c40                mt_imu_get_snapshot_ex
+                0x0000000000041d70                mt_imu_get_snapshot
+                0x0000000000041d80                mt_imu_dispose
+                0x0000000000041dd0                mt_imu_is_fresh
+                0x0000000000041ea0                mt_imu_get_stats
+                0x0000000000042080                mt_wcs_snapshot_init
+                0x00000000000420a0                mt_wcs_snapshot_is_fresh
+                0x00000000000420f0                mt_wcs_process_datagram
+                0x0000000000042110                mt_wcs_init
+                0x0000000000042210                mt_wcs_start
+                0x0000000000042290                mt_wcs_stop
+                0x00000000000422f0                mt_wcs_get_snapshot
+                0x0000000000042510                mt_wcs_is_link_ok
+                0x00000000000425a0                mt_wcs_dispose
+                0x0000000000042620                mt_cce_snapshot_init
+                0x0000000000042640                mt_cce_snapshot_is_fresh
+                0x0000000000042690                mt_cce_process_datagram
+                0x00000000000426b0                mt_cce_init
+                0x00000000000427a0                mt_cce_start
+                0x0000000000042820                mt_cce_stop
+                0x0000000000042880                mt_cce_get_snapshot
+                0x0000000000042a40                mt_cce_is_link_ok
+                0x0000000000042ad0                mt_cce_dispose
+                0x0000000000042b50                mt_cce_tier_as_json
+                0x0000000000042bb0                mt_now_ms
+                0x0000000000042bc0                mt_monotonic_ms
+                0x0000000000042c30                mt_updated_ms_is_fresh
+                0x0000000000042ca0                mt_json_object_get
+                0x0000000000042cb0                mt_json_as_double
+ *fill*         0x0000000000042d0d        0x3 
+ .text          0x0000000000042d10     0x4447 build/libmain-display.a(panel_io.o)
+                0x00000000000454d0                PanelIoController_init
+                0x00000000000457c0                PanelIoController_init_default
+                0x00000000000457f0                PanelIoController_start
+                0x0000000000045d60                PanelIoController_stop
+                0x0000000000045e20                PanelIoController_destroy
+                0x0000000000045f80                PanelIoController_input_value
+                0x0000000000046020                PanelIoController_snapshot
+                0x00000000000461f0                PanelSnapshot_destroy
+                0x00000000000462f0                PanelSnapshot_get_by_id
+                0x0000000000046330                PanelSnapshot_get_by_name
+                0x0000000000046470                PanelIoController_set_led
+                0x0000000000046ae0                PanelIoController_pulse_led
+                0x0000000000046c20                PanelIoController_now_ms
+                0x0000000000046c90                PanelIoController_ingest_datagram
+                0x0000000000046cd0                PanelIoController_age_ms
+                0x0000000000046d40                PanelIoController_is_connected
+                0x0000000000046dd0                PanelIoController_get_stats
+                0x0000000000046fd0                PanelIoController_reset_stats
+                0x0000000000047060                PanelIoController_last_error
+ *fill*         0x0000000000047157        0x9 
+ .text          0x0000000000047160     0x696c build/libmain-display.a(radar_tracker.o)
+                0x000000000004b9b0                RadarTrackerModule_init
+                0x000000000004bce0                RadarTrackerModule_init_default
+                0x000000000004bd30                RadarTrackerModule_start
+                0x000000000004bdf0                RadarTrackerModule_stop
+                0x000000000004be90                RadarTrackerModule_destroy
+                0x000000000004bfd0                RadarTrackerModule_set_own_gps
+                0x000000000004c0a0                RadarTrackerModule_configure_display_smoothing
+                0x000000000004c190                RadarTrackerModule_ingest_payload
+                0x000000000004c2c0                RadarTrackerModule_purge_stale
+                0x000000000004c3a0                RadarTrackerModule_get_rx_stats
+                0x000000000004c4f0                RadarTrackerModule_is_fresh
+                0x000000000004c640                RadarTrackerModule_get_snapshot_at
+                0x000000000004ce50                RadarTrackerModule_get_snapshot
+                0x000000000004ced0                RadarSnapshot_destroy
+                0x000000000004cef0                RadarSnapshot_to_json
+ *fill*         0x000000000004dacc        0x4 
+ .text          0x000000000004dad0      0x573 build/libmain-display.a(target_velocity_estimator.o)
+                0x000000000004dd10                target_velocity_estimator_init
+                0x000000000004dd70                target_velocity_estimator_init_default
+                0x000000000004ddb0                target_velocity_estimator_reset
+                0x000000000004dde0                target_velocity_estimator_destroy
+                0x000000000004de30                target_velocity_estimator_update
+ *fill*         0x000000000004e043        0xd 
+ .text          0x000000000004e050      0xef0 build/libmain-display.a(tracker_motion_estimator.o)
+                0x000000000004e490                tracker_motion_estimator_init
+                0x000000000004e5d0                tracker_motion_estimator_init_default
+                0x000000000004e6a0                tracker_motion_estimator_reset
+                0x000000000004e700                tracker_motion_estimator_destroy
+                0x000000000004e760                tracker_motion_estimator_update
+ .text          0x000000000004ef40      0xb4b build/libmain-display.a(tracker_publish.o)
+                0x000000000004f2d0                tracker_publish_process
+                0x000000000004f5e0                tracker_publish_get_stats
+                0x000000000004f650                tracker_publish_destroy
+                0x000000000004f710                tracker_publish_create
+ *fill*         0x000000000004fa8b        0x5 
+ .text          0x000000000004fa90     0x5299 build/libmain-display.a(video_manager.o)
+                0x00000000000519f0                video_manager_init
+                0x0000000000052640                video_manager_read_frame
+                0x0000000000052950                video_manager_read_frame_with_metadata
+                0x00000000000529e0                video_frame_result_destroy
+                0x0000000000052a20                video_manager_detach_capture
+                0x0000000000052a90                video_manager_release_detached_capture
+                0x0000000000052ac0                video_manager_release
+                0x0000000000054110                video_manager_get_resolution
+                0x0000000000054150                video_manager_last_error
+                0x0000000000054170                vm_shared_frame_ref
+                0x0000000000054190                vm_shared_frame_unref
+                0x00000000000541d0                video_session_state_name
+                0x0000000000054240                video_session_options_init
+                0x0000000000054290                video_session_init
+                0x0000000000054560                video_session_set_sources
+                0x00000000000546b0                video_session_start
+                0x00000000000547c0                video_session_select
+                0x0000000000054880                video_session_acquire_frame
+                0x00000000000548e0                video_session_get_status
+                0x0000000000054ac0                video_session_stop
+                0x0000000000054c90                video_session_destroy
+ *fill*         0x0000000000054d29        0x7 
+ .text          0x0000000000054d30     0x2aa2 build/libmain-display.a(video_sources.o)
+                0x00000000000559f0                video_sources_normalize_config_target
+                0x0000000000055b70                video_sources_load_configured
+                0x0000000000055d60                video_sources_default_prefers_internal
+                0x0000000000055de0                video_sources_configured_source_key
+                0x0000000000055ea0                video_sources_configured_source_keys
+                0x0000000000056020                video_sources_scan_local
+                0x0000000000056950                video_sources_merge_local
+                0x0000000000056c90                video_sources_resolve_default_index
+                0x0000000000056e90                video_sources_scanner_init
+                0x0000000000056fd0                video_sources_scanner_start
+                0x00000000000570c0                video_sources_scanner_poll
+                0x00000000000572b0                video_sources_scanner_dispose
+                0x0000000000057310                video_sources_build_list
+                0x0000000000057570                video_sources_kind_name
+                0x00000000000575f0                video_sources_describe
+                0x0000000000057610                video_sources_validate
+ *fill*         0x00000000000577d2        0xe 
+ .text          0x00000000000577e0     0x1bac build/libmain-display.a(video_capture_opencv.o)
+                0x00000000000582b0                video_manager_opencv_backend
+                0x0000000000058380                video_sources_opencv_backend
+ *fill*         0x000000000005938c        0x4 
  .text._ZNSt6thread24_M_thread_deps_never_runEv
-                0x00000000000593a0        0x5 build/libmain-display.a(video_capture_opencv.o)
-                0x00000000000593a0                std::thread::_M_thread_deps_never_run()
- *fill*         0x00000000000593a5        0xb 
+                0x0000000000059390        0x5 build/libmain-display.a(video_capture_opencv.o)
+                0x0000000000059390                std::thread::_M_thread_deps_never_run()
+ *fill*         0x0000000000059395        0xb 
  .text._ZNSt16_Sp_counted_baseILN9__gnu_cxx12_Lock_policyE2EE24_M_release_last_use_coldEv
-                0x00000000000593b0       0x4c build/libmain-display.a(video_capture_opencv.o)
-                0x00000000000593b0                std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release_last_use_cold()
- *fill*         0x00000000000593fc        0x4 
+                0x00000000000593a0       0x4c build/libmain-display.a(video_capture_opencv.o)
+                0x00000000000593a0                std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release_last_use_cold()
+ *fill*         0x00000000000593ec        0x4 
  .text._ZNSt16_Sp_counted_baseILN9__gnu_cxx12_Lock_policyE2EE10_M_releaseEv
-                0x0000000000059400       0x75 build/libmain-display.a(video_capture_opencv.o)
-                0x0000000000059400                std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release()
- *fill*         0x0000000000059475        0xb 
- .text          0x0000000000059480     0xf341 build/libmain-display.a(window_manager.o)
-                0x000000000005a1a0                window_manager_init
-                0x000000000005a760                window_manager_reset_dynamic_tracker_state
-                0x000000000005a780                window_manager_update_mouse_position
-                0x000000000005a7a0                window_manager_clear_mouse_position
-                0x000000000005a7c0                window_manager_get_tracker_measurement_age_ms
-                0x000000000005a8b0                window_manager_get_tracker_publish_metadata
-                0x000000000005aa20                window_manager_reset_tracker_measurement_if_context_changed
-                0x000000000005ac00                window_manager_mark_tracker_measurement_lost
-                0x000000000005b1c0                window_manager_should_publish_tracker_measurement
-                0x000000000005b560                window_manager_set_active_camera_fov
-                0x000000000005b650                window_manager_get_content_rect
-                0x000000000005b7b0                window_manager_map_display_point_to_remote
-                0x000000000005bb50                window_manager_clamp_display_point_to_content
-                0x000000000005bc10                window_manager_map_remote_point_to_display
-                0x000000000005bf20                window_manager_display_point_to_angle_deg
-                0x000000000005c120                window_manager_angle_to_display_point
-                0x000000000005c3d0                window_manager_horizontal_fov_to_axes
-                0x000000000005c470                window_manager_update_tracker_publish_measurement
-                0x000000000005cca0                window_manager_compute_tracker_angles
-                0x000000000005ce80                window_manager_get_remote_frame_size
-                0x000000000005cf30                window_manager_normalize_signed_angle_deg
-                0x000000000005cf80                window_manager_wrap_delta_deg
-                0x000000000005d070                window_manager_is_tick_multiple
-                0x000000000005d0d0                window_manager_iter_tick_values
-                0x000000000005d200                window_manager_format_heading_value
-                0x000000000005d2e0                window_manager_format_signed_degree
-                0x000000000005d390                window_manager_format_dms_simple
-                0x000000000005d500                window_manager_is_right_mouse_event
-                0x000000000005d530                window_manager_set_mouse_callback
-                0x000000000005d5f0                window_manager_set_mode
-                0x000000000005d680                window_manager_get_mode
-                0x000000000005d6c0                window_manager_toggle_mode
-                0x000000000005d790                window_manager_get_graticule_mode
-                0x000000000005d7d0                window_manager_toggle_graticule_mode
-                0x000000000005d8a0                window_manager_set_graticule_mode
-                0x000000000005d930                window_manager_toggle_artificial_horizon
-                0x000000000005d950                window_manager_toggle_star_field
-                0x000000000005d970                window_manager_toggle_adsb_overlay
-                0x000000000005d990                window_manager_toggle_adsb_cue_overlay
-                0x000000000005d9b0                window_manager_toggle_radar_cue_overlay
-                0x000000000005d9d0                window_manager_set_artificial_horizon
-                0x000000000005da00                window_manager_set_star_field
-                0x000000000005da30                window_manager_set_adsb_overlay
-                0x000000000005da60                window_manager_set_adsb_cue_overlay
-                0x000000000005da90                window_manager_set_radar_cue_overlay
-                0x000000000005dac0                window_manager_set_artificial_horizon_enabled
-                0x000000000005daf0                window_manager_is_artificial_horizon_enabled
-                0x000000000005db10                window_manager_set_star_field_enabled
-                0x000000000005db40                window_manager_is_star_field_enabled
-                0x000000000005db60                window_manager_set_adsb_overlay_enabled
-                0x000000000005db90                window_manager_is_adsb_overlay_enabled
-                0x000000000005dbb0                window_manager_set_adsb_cue_overlay_enabled
-                0x000000000005dbe0                window_manager_is_adsb_cue_overlay_enabled
-                0x000000000005dc00                window_manager_set_radar_cue_overlay_enabled
-                0x000000000005dc30                window_manager_is_radar_cue_overlay_enabled
-                0x000000000005dc50                window_manager_toggle_spotlight_article
-                0x000000000005dee0                window_manager_is_spotlight_article_enabled
-                0x000000000005dfa0                window_manager_get_enabled_spotlight_articles
-                0x000000000005e0e0                window_manager_rotation_x
-                0x000000000005e1b0                window_manager_rotation_y
-                0x000000000005e290                window_manager_rotation_z
-                0x000000000005e510                window_manager_tracker_camera_basis
-                0x000000000005e540                window_manager_gravity_vehicle_frame
-                0x000000000005e560                window_manager_draw_artificial_horizon
-                0x000000000005f110                window_manager_draw_adsb_cue_overlays
-                0x000000000005fc50                window_manager_draw_satellite_icon
-                0x000000000005fe00                window_manager_draw_navigation_block
-                0x0000000000060720                window_manager_draw_status_banner
-                0x0000000000060cb0                window_manager_offset_angles_at_range
-                0x0000000000060d30                window_manager_toggle_fullscreen
-                0x0000000000060dd0                window_manager_create_window
-                0x0000000000061020                window_manager_refresh_display_geometry
-                0x0000000000061140                window_manager_show_frame
-                0x00000000000611a0                window_manager_prepare_frame
-                0x00000000000619e0                window_manager_show_frame_data
-                0x0000000000061a70                window_manager_destroy_window
-                0x0000000000061aa0                window_manager_dispose
-                0x0000000000061b20                window_manager_last_error
-                0x0000000000061b40                window_manager_scale_x
-                0x0000000000061b70                window_manager_scale_y
-                0x0000000000061ba0                window_manager_percentile
-                0x0000000000061e30                window_manager_get_hud_perf_ms
-                0x0000000000061e80                window_manager_floats_differ
-                0x0000000000061ea0                window_manager_set_tracker_angles
-                0x0000000000061ef0                window_manager_get_tracker_motion_deg
-                0x0000000000061f60                window_manager_get_tracker_publish_deg
-                0x0000000000061fd0                window_manager_resolve_tracker_camera_key
-                0x0000000000062010                window_manager_camera_key_to_display_id
-                0x0000000000062080                window_manager_get_tracker_center
-                0x0000000000062170                window_manager_get_reticle_center
-                0x0000000000062220                window_manager_get_camera_fov_deg
-                0x00000000000622d0                window_manager_draw_tracker_overlay
-                0x00000000000630b0                window_manager_scale_point_to_rect
-                0x0000000000063220                window_manager_record_tracker_slip
-                0x0000000000063380                window_manager_get_tracker_slip_display
-                0x00000000000634c0                window_manager_draw_triangle_marker
-                0x0000000000063720                window_manager_draw_vertical_graticule
-                0x00000000000640a0                window_manager_draw_panel_rect
-                0x0000000000064180                window_manager_draw_panel_divider
-                0x0000000000064370                window_manager_draw_value_box
-                0x00000000000646a0                window_manager_draw_horizontal_graticule
-                0x0000000000065490                window_manager_draw_panel_label_value
-                0x00000000000656f0                window_manager_draw_status_pill
-                0x0000000000065aa0                window_manager_article_status_style
-                0x0000000000065c30                window_manager_ulm_state_fill
-                0x0000000000065d50                window_manager_ulm_tier_article_labels
-                0x0000000000065e60                window_manager_ulm_tier_bcu_group
-                0x0000000000065f00                window_manager_build_tracking_box_helper_lines
-                0x00000000000662c0                window_manager_draw_tracking_box_helper
-                0x0000000000066400                window_manager_draw_static_tracking_box_helper
-                0x00000000000666a0                window_manager_draw_spotlight_overlay
-                0x0000000000066d70                window_manager_draw_manual_track_selection
-                0x0000000000067100                window_manager_draw_point_designation_overlay
-                0x0000000000067520                window_manager_draw_text
-                0x00000000000675b0                window_manager_draw_graticule
-                0x00000000000684e0                window_manager_draw_heading_graticule
- *fill*         0x00000000000687c1        0xf 
- .text          0x00000000000687d0     0x25a9 build/libmain-display.a(joystick_drop_listener.o)
-                0x000000000006a2e0                joystick_drop_listener_create
-                0x000000000006a500                joystick_drop_listener_start
-                0x000000000006a940                joystick_drop_listener_stop
-                0x000000000006a960                joystick_drop_listener_snapshot
-                0x000000000006acd0                joystick_drop_listener_snapshot_free
-                0x000000000006acf0                joystick_drop_listener_destroy
- *fill*         0x000000000006ad79        0x7 
- .text          0x000000000006ad80     0x1f3b build/libmain-display.a(logger.o)
-                0x000000000006bb80                console_debug_enabled
-                0x000000000006bbe0                console_debug_print
-                0x000000000006bd20                logger_set_default_dir
-                0x000000000006bd40                logger_set_fallback_dir
-                0x000000000006bd60                logger_get_default_dir
-                0x000000000006bdf0                logger_init
-                0x000000000006c100                logger_level_name_of
-                0x000000000006c150                logger_level_from_string
-                0x000000000006c2c0                logger_vlogf
-                0x000000000006c310                logger_log
-                0x000000000006c3c0                logger_debug
-                0x000000000006c480                logger_info
-                0x000000000006c540                logger_warning
-                0x000000000006c600                logger_error
-                0x000000000006c6c0                logger_critical
-                0x000000000006c780                logger_errno
-                0x000000000006c920                logger_lifecycle_level
-                0x000000000006caa0                logger_lifecycle
-                0x000000000006cac0                logger_set_level
-                0x000000000006cb00                logger_get_level
-                0x000000000006cb50                logger_is_enabled_for
-                0x000000000006cbb0                logger_flush
-                0x000000000006cc10                logger_close
-                0x000000000006cc90                console_debug_cache_clear
- *fill*         0x000000000006ccbb        0x5 
- .text          0x000000000006ccc0     0x25e2 build/libmain-display.a(tracker_control.o)
-                0x000000000006da00                tracker_control_output_settings_init
-                0x000000000006da40                tracker_measurement_mailbox_init
-                0x000000000006dab0                tracker_measurement_mailbox_destroy
-                0x000000000006dae0                tracker_measurement_mailbox_submit
-                0x000000000006db80                tracker_measurement_mailbox_take_pending
-                0x000000000006dc20                tracker_measurement_mailbox_mark_published
-                0x000000000006dc80                tracker_control_processor_init
-                0x000000000006dd90                tracker_control_processor_destroy
-                0x000000000006ddc0                tracker_control_processor_process_snapshot
-                0x000000000006e970                tracker_measurement_to_payload_json
- *fill*         0x000000000006f2a2        0xe 
- .text          0x000000000006f2b0     0x1d88 build/libmain-display.a(tracker_measurement.o)
-                0x000000000006f970                tracker_measurement_output_settings_init
-                0x000000000006f990                tracker_measurement_state_init
-                0x000000000006f9f0                tracker_measurement_state_clear_metadata
-                0x000000000006fa10                tracker_measurement_state_destroy
-                0x000000000006fa30                tracker_measurement_state_set_metadata
-                0x000000000006fc90                tracker_measurement_state_get_metadata
-                0x000000000006fd10                shape_tracker_measurement
-                0x0000000000070d10                tracker_demo_sequence
-                0x0000000000070ee0                tracker_measurement_result_list_destroy
-                0x0000000000070f20                tracker_measurement_print_demo
- .text          0x0000000000071038        0x0 /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o
- .text          0x0000000000071038        0x0 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+                0x00000000000593f0       0x75 build/libmain-display.a(video_capture_opencv.o)
+                0x00000000000593f0                std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release()
+ *fill*         0x0000000000059465        0xb 
+ .text          0x0000000000059470     0xf341 build/libmain-display.a(window_manager.o)
+                0x000000000005a190                window_manager_init
+                0x000000000005a750                window_manager_reset_dynamic_tracker_state
+                0x000000000005a770                window_manager_update_mouse_position
+                0x000000000005a790                window_manager_clear_mouse_position
+                0x000000000005a7b0                window_manager_get_tracker_measurement_age_ms
+                0x000000000005a8a0                window_manager_get_tracker_publish_metadata
+                0x000000000005aa10                window_manager_reset_tracker_measurement_if_context_changed
+                0x000000000005abf0                window_manager_mark_tracker_measurement_lost
+                0x000000000005b1b0                window_manager_should_publish_tracker_measurement
+                0x000000000005b550                window_manager_set_active_camera_fov
+                0x000000000005b640                window_manager_get_content_rect
+                0x000000000005b7a0                window_manager_map_display_point_to_remote
+                0x000000000005bb40                window_manager_clamp_display_point_to_content
+                0x000000000005bc00                window_manager_map_remote_point_to_display
+                0x000000000005bf10                window_manager_display_point_to_angle_deg
+                0x000000000005c110                window_manager_angle_to_display_point
+                0x000000000005c3c0                window_manager_horizontal_fov_to_axes
+                0x000000000005c460                window_manager_update_tracker_publish_measurement
+                0x000000000005cc90                window_manager_compute_tracker_angles
+                0x000000000005ce70                window_manager_get_remote_frame_size
+                0x000000000005cf20                window_manager_normalize_signed_angle_deg
+                0x000000000005cf70                window_manager_wrap_delta_deg
+                0x000000000005d060                window_manager_is_tick_multiple
+                0x000000000005d0c0                window_manager_iter_tick_values
+                0x000000000005d1f0                window_manager_format_heading_value
+                0x000000000005d2d0                window_manager_format_signed_degree
+                0x000000000005d380                window_manager_format_dms_simple
+                0x000000000005d4f0                window_manager_is_right_mouse_event
+                0x000000000005d520                window_manager_set_mouse_callback
+                0x000000000005d5e0                window_manager_set_mode
+                0x000000000005d670                window_manager_get_mode
+                0x000000000005d6b0                window_manager_toggle_mode
+                0x000000000005d780                window_manager_get_graticule_mode
+                0x000000000005d7c0                window_manager_toggle_graticule_mode
+                0x000000000005d890                window_manager_set_graticule_mode
+                0x000000000005d920                window_manager_toggle_artificial_horizon
+                0x000000000005d940                window_manager_toggle_star_field
+                0x000000000005d960                window_manager_toggle_adsb_overlay
+                0x000000000005d980                window_manager_toggle_adsb_cue_overlay
+                0x000000000005d9a0                window_manager_toggle_radar_cue_overlay
+                0x000000000005d9c0                window_manager_set_artificial_horizon
+                0x000000000005d9f0                window_manager_set_star_field
+                0x000000000005da20                window_manager_set_adsb_overlay
+                0x000000000005da50                window_manager_set_adsb_cue_overlay
+                0x000000000005da80                window_manager_set_radar_cue_overlay
+                0x000000000005dab0                window_manager_set_artificial_horizon_enabled
+                0x000000000005dae0                window_manager_is_artificial_horizon_enabled
+                0x000000000005db00                window_manager_set_star_field_enabled
+                0x000000000005db30                window_manager_is_star_field_enabled
+                0x000000000005db50                window_manager_set_adsb_overlay_enabled
+                0x000000000005db80                window_manager_is_adsb_overlay_enabled
+                0x000000000005dba0                window_manager_set_adsb_cue_overlay_enabled
+                0x000000000005dbd0                window_manager_is_adsb_cue_overlay_enabled
+                0x000000000005dbf0                window_manager_set_radar_cue_overlay_enabled
+                0x000000000005dc20                window_manager_is_radar_cue_overlay_enabled
+                0x000000000005dc40                window_manager_toggle_spotlight_article
+                0x000000000005ded0                window_manager_is_spotlight_article_enabled
+                0x000000000005df90                window_manager_get_enabled_spotlight_articles
+                0x000000000005e0d0                window_manager_rotation_x
+                0x000000000005e1a0                window_manager_rotation_y
+                0x000000000005e280                window_manager_rotation_z
+                0x000000000005e500                window_manager_tracker_camera_basis
+                0x000000000005e530                window_manager_gravity_vehicle_frame
+                0x000000000005e550                window_manager_draw_artificial_horizon
+                0x000000000005f100                window_manager_draw_adsb_cue_overlays
+                0x000000000005fc40                window_manager_draw_satellite_icon
+                0x000000000005fdf0                window_manager_draw_navigation_block
+                0x0000000000060710                window_manager_draw_status_banner
+                0x0000000000060ca0                window_manager_offset_angles_at_range
+                0x0000000000060d20                window_manager_toggle_fullscreen
+                0x0000000000060dc0                window_manager_create_window
+                0x0000000000061010                window_manager_refresh_display_geometry
+                0x0000000000061130                window_manager_show_frame
+                0x0000000000061190                window_manager_prepare_frame
+                0x00000000000619d0                window_manager_show_frame_data
+                0x0000000000061a60                window_manager_destroy_window
+                0x0000000000061a90                window_manager_dispose
+                0x0000000000061b10                window_manager_last_error
+                0x0000000000061b30                window_manager_scale_x
+                0x0000000000061b60                window_manager_scale_y
+                0x0000000000061b90                window_manager_percentile
+                0x0000000000061e20                window_manager_get_hud_perf_ms
+                0x0000000000061e70                window_manager_floats_differ
+                0x0000000000061e90                window_manager_set_tracker_angles
+                0x0000000000061ee0                window_manager_get_tracker_motion_deg
+                0x0000000000061f50                window_manager_get_tracker_publish_deg
+                0x0000000000061fc0                window_manager_resolve_tracker_camera_key
+                0x0000000000062000                window_manager_camera_key_to_display_id
+                0x0000000000062070                window_manager_get_tracker_center
+                0x0000000000062160                window_manager_get_reticle_center
+                0x0000000000062210                window_manager_get_camera_fov_deg
+                0x00000000000622c0                window_manager_draw_tracker_overlay
+                0x00000000000630a0                window_manager_scale_point_to_rect
+                0x0000000000063210                window_manager_record_tracker_slip
+                0x0000000000063370                window_manager_get_tracker_slip_display
+                0x00000000000634b0                window_manager_draw_triangle_marker
+                0x0000000000063710                window_manager_draw_vertical_graticule
+                0x0000000000064090                window_manager_draw_panel_rect
+                0x0000000000064170                window_manager_draw_panel_divider
+                0x0000000000064360                window_manager_draw_value_box
+                0x0000000000064690                window_manager_draw_horizontal_graticule
+                0x0000000000065480                window_manager_draw_panel_label_value
+                0x00000000000656e0                window_manager_draw_status_pill
+                0x0000000000065a90                window_manager_article_status_style
+                0x0000000000065c20                window_manager_ulm_state_fill
+                0x0000000000065d40                window_manager_ulm_tier_article_labels
+                0x0000000000065e50                window_manager_ulm_tier_bcu_group
+                0x0000000000065ef0                window_manager_build_tracking_box_helper_lines
+                0x00000000000662b0                window_manager_draw_tracking_box_helper
+                0x00000000000663f0                window_manager_draw_static_tracking_box_helper
+                0x0000000000066690                window_manager_draw_spotlight_overlay
+                0x0000000000066d60                window_manager_draw_manual_track_selection
+                0x00000000000670f0                window_manager_draw_point_designation_overlay
+                0x0000000000067510                window_manager_draw_text
+                0x00000000000675a0                window_manager_draw_graticule
+                0x00000000000684d0                window_manager_draw_heading_graticule
+ *fill*         0x00000000000687b1        0xf 
+ .text          0x00000000000687c0     0x25a9 build/libmain-display.a(joystick_drop_listener.o)
+                0x000000000006a2d0                joystick_drop_listener_create
+                0x000000000006a4f0                joystick_drop_listener_start
+                0x000000000006a930                joystick_drop_listener_stop
+                0x000000000006a950                joystick_drop_listener_snapshot
+                0x000000000006acc0                joystick_drop_listener_snapshot_free
+                0x000000000006ace0                joystick_drop_listener_destroy
+ *fill*         0x000000000006ad69        0x7 
+ .text          0x000000000006ad70     0x1f3b build/libmain-display.a(logger.o)
+                0x000000000006bb70                console_debug_enabled
+                0x000000000006bbd0                console_debug_print
+                0x000000000006bd10                logger_set_default_dir
+                0x000000000006bd30                logger_set_fallback_dir
+                0x000000000006bd50                logger_get_default_dir
+                0x000000000006bde0                logger_init
+                0x000000000006c0f0                logger_level_name_of
+                0x000000000006c140                logger_level_from_string
+                0x000000000006c2b0                logger_vlogf
+                0x000000000006c300                logger_log
+                0x000000000006c3b0                logger_debug
+                0x000000000006c470                logger_info
+                0x000000000006c530                logger_warning
+                0x000000000006c5f0                logger_error
+                0x000000000006c6b0                logger_critical
+                0x000000000006c770                logger_errno
+                0x000000000006c910                logger_lifecycle_level
+                0x000000000006ca90                logger_lifecycle
+                0x000000000006cab0                logger_set_level
+                0x000000000006caf0                logger_get_level
+                0x000000000006cb40                logger_is_enabled_for
+                0x000000000006cba0                logger_flush
+                0x000000000006cc00                logger_close
+                0x000000000006cc80                console_debug_cache_clear
+ *fill*         0x000000000006ccab        0x5 
+ .text          0x000000000006ccb0     0x25e2 build/libmain-display.a(tracker_control.o)
+                0x000000000006d9f0                tracker_control_output_settings_init
+                0x000000000006da30                tracker_measurement_mailbox_init
+                0x000000000006daa0                tracker_measurement_mailbox_destroy
+                0x000000000006dad0                tracker_measurement_mailbox_submit
+                0x000000000006db70                tracker_measurement_mailbox_take_pending
+                0x000000000006dc10                tracker_measurement_mailbox_mark_published
+                0x000000000006dc70                tracker_control_processor_init
+                0x000000000006dd80                tracker_control_processor_destroy
+                0x000000000006ddb0                tracker_control_processor_process_snapshot
+                0x000000000006e960                tracker_measurement_to_payload_json
+ *fill*         0x000000000006f292        0xe 
+ .text          0x000000000006f2a0     0x1d88 build/libmain-display.a(tracker_measurement.o)
+                0x000000000006f960                tracker_measurement_output_settings_init
+                0x000000000006f980                tracker_measurement_state_init
+                0x000000000006f9e0                tracker_measurement_state_clear_metadata
+                0x000000000006fa00                tracker_measurement_state_destroy
+                0x000000000006fa20                tracker_measurement_state_set_metadata
+                0x000000000006fc80                tracker_measurement_state_get_metadata
+                0x000000000006fd00                shape_tracker_measurement
+                0x0000000000070d00                tracker_demo_sequence
+                0x0000000000070ed0                tracker_measurement_result_list_destroy
+                0x0000000000070f10                tracker_measurement_print_demo
+ .text          0x0000000000071028        0x0 /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o
+ .text          0x0000000000071028        0x0 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
  *(.gnu.warning)
 
-.fini           0x0000000000071038        0xd
+.fini           0x0000000000071028        0xd
  *(SORT_NONE(.fini))
- .fini          0x0000000000071038        0x8 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o
-                0x0000000000071038                _fini
- .fini          0x0000000000071040        0x5 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+ .fini          0x0000000000071028        0x8 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o
+                0x0000000000071028                _fini
+ .fini          0x0000000000071030        0x5 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
                 [!provide]                        PROVIDE (__etext = .)
                 [!provide]                        PROVIDE (_etext = .)
                 [!provide]                        PROVIDE (etext = .)
                 0x0000000000072000                . = ALIGN (CONSTANT (MAXPAGESIZE))
                 0x0000000000072000                . = SEGMENT_START ("rodata-segment", (ALIGN (CONSTANT (MAXPAGESIZE)) + (. & (CONSTANT (MAXPAGESIZE) - 0x1))))
 
-.rodata         0x0000000000072000     0xc5d0
+.rodata         0x0000000000072000     0xc5b0
  *(.rodata .rodata.* .gnu.linkonce.r.*)
  .rodata.cst4   0x0000000000072000       0x10 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
                                           0x4 (size before relaxing)
                 0x0000000000072000                _IO_stdin_used
  .rodata.str1.1
-                0x0000000000072010     0x36ff build/main.o
+                0x0000000000072010     0x370e build/main.o
                                          0xa4 (size before relaxing)
- *fill*         0x000000000007570f        0x1 
+ *fill*         0x000000000007571e        0x2 
  .rodata.str1.8
-                0x0000000000075710     0x65a2 build/main.o
+                0x0000000000075720     0x6582 build/main.o
                                          0xdc (size before relaxing)
  .rodata.str1.1
-                0x000000000007bcb2      0x1b2 build/gui.o
+                0x000000000007bca2      0x1b2 build/gui.o
  .rodata.str1.8
-                0x000000000007bcb2       0xf3 build/gui.o
- *fill*         0x000000000007bcb2        0xe 
- .rodata.cst16  0x000000000007bcc0      0xdc0 build/gui.o
+                0x000000000007bca2       0xf3 build/gui.o
+ *fill*         0x000000000007bca2        0xe 
+ .rodata.cst16  0x000000000007bcb0      0xdc0 build/gui.o
                                          0x10 (size before relaxing)
- .rodata.cst8   0x000000000007ca80      0xd30 build/gui.o
+ .rodata.cst8   0x000000000007ca70      0xd30 build/gui.o
                                          0x50 (size before relaxing)
  .rodata.str1.1
-                0x000000000007d7b0      0x402 build/hud.o
+                0x000000000007d7a0      0x402 build/hud.o
  .rodata.str1.8
-                0x000000000007d7b0     0x3760 build/hud.o
- .rodata        0x000000000007d7b0       0xa8 build/hud.o
- .rodata.cst8   0x000000000007d858      0x928 build/hud.o
- .rodata.cst16  0x000000000007d858       0x70 build/hud.o
+                0x000000000007d7a0     0x3760 build/hud.o
+ .rodata        0x000000000007d7a0       0xa8 build/hud.o
+ .rodata.cst8   0x000000000007d848      0x928 build/hud.o
+ .rodata.cst16  0x000000000007d848       0x70 build/hud.o
  .rodata.str1.1
-                0x000000000007d858      0x20a build/context_menu.o
+                0x000000000007d848      0x20a build/context_menu.o
  .rodata.str1.8
-                0x000000000007d858      0x442 build/context_menu.o
- *fill*         0x000000000007d858        0x8 
- .rodata        0x000000000007d860       0x58 build/context_menu.o
- .rodata.cst8   0x000000000007d8b8      0x170 build/context_menu.o
- .rodata.cst16  0x000000000007d8b8       0x20 build/context_menu.o
+                0x000000000007d848      0x442 build/context_menu.o
+ *fill*         0x000000000007d848        0x8 
+ .rodata        0x000000000007d850       0x58 build/context_menu.o
+ .rodata.cst8   0x000000000007d8a8      0x170 build/context_menu.o
+ .rodata.cst16  0x000000000007d8a8       0x20 build/context_menu.o
  .rodata.str1.1
-                0x000000000007d8b8       0xfe build/window_manager.o
- .rodata.cst8   0x000000000007d8b8       0x10 build/window_manager.o
+                0x000000000007d8a8       0xfe build/window_manager.o
+ .rodata.cst8   0x000000000007d8a8       0x10 build/window_manager.o
  .rodata.str1.8
-                0x000000000007d8b8      0x3a5 build/gui_tracking.o
+                0x000000000007d8a8      0x385 build/gui_tracking.o
  .rodata.str1.1
-                0x000000000007d8b8       0xdb build/gui_tracking.o
- .rodata.cst8   0x000000000007d8b8      0x100 build/gui_tracking.o
- .rodata.cst16  0x000000000007d8b8       0x20 build/gui_tracking.o
+                0x000000000007d8a8       0xef build/gui_tracking.o
+ .rodata.cst8   0x000000000007d8a8      0x100 build/gui_tracking.o
+ .rodata.cst16  0x000000000007d8a8       0x20 build/gui_tracking.o
  .rodata.str1.1
-                0x000000000007d8b8       0x3d build/hud_overlays.o
- .rodata.cst8   0x000000000007d8b8       0x40 build/hud_overlays.o
+                0x000000000007d8a8       0x3d build/hud_overlays.o
+ .rodata.cst8   0x000000000007d8a8       0x40 build/hud_overlays.o
  .rodata.str1.1
-                0x000000000007d8b8      0x120 build/libmain-display.a(adsb_tracker.o)
+                0x000000000007d8a8      0x120 build/libmain-display.a(adsb_tracker.o)
  .rodata.str1.8
-                0x000000000007d8b8       0xca build/libmain-display.a(adsb_tracker.o)
- .rodata        0x000000000007d8b8      0x1d4 build/libmain-display.a(adsb_tracker.o)
- .rodata.cst8   0x000000000007da8c      0x138 build/libmain-display.a(adsb_tracker.o)
- .rodata.cst16  0x000000000007da8c       0x80 build/libmain-display.a(adsb_tracker.o)
- *fill*         0x000000000007da8c       0x14 
- .rodata        0x000000000007daa0      0x1db build/libmain-display.a(bgr_draw.o)
- .rodata.cst8   0x000000000007dc7b       0x18 build/libmain-display.a(bgr_draw.o)
+                0x000000000007d8a8       0xca build/libmain-display.a(adsb_tracker.o)
+ .rodata        0x000000000007d8a8      0x1d4 build/libmain-display.a(adsb_tracker.o)
+ .rodata.cst8   0x000000000007da7c      0x138 build/libmain-display.a(adsb_tracker.o)
+ .rodata.cst16  0x000000000007da7c       0x80 build/libmain-display.a(adsb_tracker.o)
+ *fill*         0x000000000007da7c        0x4 
+ .rodata        0x000000000007da80      0x1db build/libmain-display.a(bgr_draw.o)
+ .rodata.cst8   0x000000000007dc5b       0x18 build/libmain-display.a(bgr_draw.o)
  .rodata.str1.1
-                0x000000000007dc7b      0xff1 build/libmain-display.a(config_loader.o)
+                0x000000000007dc5b      0xff1 build/libmain-display.a(config_loader.o)
  .rodata.str1.8
-                0x000000000007dc7b      0x401 build/libmain-display.a(config_loader.o)
- .rodata.cst16  0x000000000007dc7b      0x1e0 build/libmain-display.a(config_loader.o)
- .rodata.cst8   0x000000000007dc7b      0x120 build/libmain-display.a(config_loader.o)
+                0x000000000007dc5b      0x401 build/libmain-display.a(config_loader.o)
+ .rodata.cst16  0x000000000007dc5b      0x1e0 build/libmain-display.a(config_loader.o)
+ .rodata.cst8   0x000000000007dc5b      0x120 build/libmain-display.a(config_loader.o)
  .rodata.str1.1
-                0x000000000007dc7b        0x1 build/libmain-display.a(external_track_sender.o)
+                0x000000000007dc5b        0x1 build/libmain-display.a(external_track_sender.o)
  .rodata.str1.8
-                0x000000000007dc7b      0x127 build/libmain-display.a(external_track_sender.o)
+                0x000000000007dc5b      0x127 build/libmain-display.a(external_track_sender.o)
  .rodata.str1.1
-                0x000000000007dc7b      0x1de build/libmain-display.a(ipc_Channels.o)
- *fill*         0x000000000007dc7b        0x5 
- .rodata        0x000000000007dc80      0x221 build/libmain-display.a(ipc_Channels.o)
+                0x000000000007dc5b      0x1de build/libmain-display.a(ipc_Channels.o)
+ *fill*         0x000000000007dc5b        0x5 
+ .rodata        0x000000000007dc60      0x221 build/libmain-display.a(ipc_Channels.o)
  .rodata.str1.8
-                0x000000000007dea1       0x52 build/libmain-display.a(ipc_Channels.o)
- .rodata.cst16  0x000000000007dea1      0x2a0 build/libmain-display.a(ipc_Channels.o)
- .rodata.cst4   0x000000000007dea1        0x4 build/libmain-display.a(ipc_Channels.o)
+                0x000000000007de81       0x52 build/libmain-display.a(ipc_Channels.o)
+ .rodata.cst16  0x000000000007de81      0x2a0 build/libmain-display.a(ipc_Channels.o)
+ .rodata.cst4   0x000000000007de81        0x4 build/libmain-display.a(ipc_Channels.o)
  .rodata.str1.1
-                0x000000000007dea1      0x75e build/libmain-display.a(main_runtime.o)
- *fill*         0x000000000007dea1       0x1f 
- .rodata        0x000000000007dec0       0xbc build/libmain-display.a(main_runtime.o)
+                0x000000000007de81      0x75e build/libmain-display.a(main_runtime.o)
+ *fill*         0x000000000007de81       0x1f 
+ .rodata        0x000000000007dea0       0xbc build/libmain-display.a(main_runtime.o)
  .rodata.str1.8
-                0x000000000007df7c      0x28b build/libmain-display.a(main_runtime.o)
- .rodata.cst16  0x000000000007df7c       0x40 build/libmain-display.a(main_runtime.o)
- .rodata.cst8   0x000000000007df7c       0x98 build/libmain-display.a(main_runtime.o)
+                0x000000000007df5c      0x28b build/libmain-display.a(main_runtime.o)
+ .rodata.cst16  0x000000000007df5c       0x40 build/libmain-display.a(main_runtime.o)
+ .rodata.cst8   0x000000000007df5c       0x98 build/libmain-display.a(main_runtime.o)
  .rodata.str1.1
-                0x000000000007df7c      0xaa0 build/libmain-display.a(multicast_telemetry.o)
- .rodata        0x000000000007df7c       0x7c build/libmain-display.a(multicast_telemetry.o)
+                0x000000000007df5c      0xaa0 build/libmain-display.a(multicast_telemetry.o)
+ .rodata        0x000000000007df5c       0x7c build/libmain-display.a(multicast_telemetry.o)
  .rodata.str1.8
-                0x000000000007dff8      0x1cc build/libmain-display.a(multicast_telemetry.o)
- .rodata.cst16  0x000000000007dff8       0x40 build/libmain-display.a(multicast_telemetry.o)
- .rodata.cst8   0x000000000007dff8       0x38 build/libmain-display.a(multicast_telemetry.o)
- .rodata.cst4   0x000000000007dff8        0x4 build/libmain-display.a(multicast_telemetry.o)
- .rodata        0x000000000007dff8       0xbc build/libmain-display.a(panel_io.o)
+                0x000000000007dfd8      0x1cc build/libmain-display.a(multicast_telemetry.o)
+ .rodata.cst16  0x000000000007dfd8       0x40 build/libmain-display.a(multicast_telemetry.o)
+ .rodata.cst8   0x000000000007dfd8       0x38 build/libmain-display.a(multicast_telemetry.o)
+ .rodata.cst4   0x000000000007dfd8        0x4 build/libmain-display.a(multicast_telemetry.o)
+ .rodata        0x000000000007dfd8       0xbc build/libmain-display.a(panel_io.o)
  .rodata.str1.1
-                0x000000000007e0b4      0x10f build/libmain-display.a(panel_io.o)
+                0x000000000007e094      0x10f build/libmain-display.a(panel_io.o)
  .rodata.str1.8
-                0x000000000007e0b4      0x33b build/libmain-display.a(panel_io.o)
- .rodata.cst4   0x000000000007e0b4        0x4 build/libmain-display.a(panel_io.o)
- .rodata.cst16  0x000000000007e0b4       0x80 build/libmain-display.a(panel_io.o)
- .rodata.cst8   0x000000000007e0b4       0x20 build/libmain-display.a(panel_io.o)
- .rodata        0x000000000007e0b4       0xd8 build/libmain-display.a(radar_tracker.o)
+                0x000000000007e094      0x33b build/libmain-display.a(panel_io.o)
+ .rodata.cst4   0x000000000007e094        0x4 build/libmain-display.a(panel_io.o)
+ .rodata.cst16  0x000000000007e094       0x80 build/libmain-display.a(panel_io.o)
+ .rodata.cst8   0x000000000007e094       0x20 build/libmain-display.a(panel_io.o)
+ .rodata        0x000000000007e094       0xd8 build/libmain-display.a(radar_tracker.o)
  .rodata.str1.1
-                0x000000000007e18c      0x3eb build/libmain-display.a(radar_tracker.o)
+                0x000000000007e16c      0x3eb build/libmain-display.a(radar_tracker.o)
  .rodata.str1.8
-                0x000000000007e18c      0x2d4 build/libmain-display.a(radar_tracker.o)
- .rodata.cst4   0x000000000007e18c        0x4 build/libmain-display.a(radar_tracker.o)
- .rodata.cst16  0x000000000007e18c      0x150 build/libmain-display.a(radar_tracker.o)
- .rodata.cst8   0x000000000007e18c       0xc0 build/libmain-display.a(radar_tracker.o)
- .rodata.cst8   0x000000000007e18c       0x38 build/libmain-display.a(target_velocity_estimator.o)
- .rodata.cst4   0x000000000007e18c        0x8 build/libmain-display.a(target_velocity_estimator.o)
- .rodata.cst8   0x000000000007e18c       0xa0 build/libmain-display.a(tracker_motion_estimator.o)
- .rodata.cst16  0x000000000007e18c       0x30 build/libmain-display.a(tracker_motion_estimator.o)
+                0x000000000007e16c      0x2d4 build/libmain-display.a(radar_tracker.o)
+ .rodata.cst4   0x000000000007e16c        0x4 build/libmain-display.a(radar_tracker.o)
+ .rodata.cst16  0x000000000007e16c      0x150 build/libmain-display.a(radar_tracker.o)
+ .rodata.cst8   0x000000000007e16c       0xc0 build/libmain-display.a(radar_tracker.o)
+ .rodata.cst8   0x000000000007e16c       0x38 build/libmain-display.a(target_velocity_estimator.o)
+ .rodata.cst4   0x000000000007e16c        0x8 build/libmain-display.a(target_velocity_estimator.o)
+ .rodata.cst8   0x000000000007e16c       0xa0 build/libmain-display.a(tracker_motion_estimator.o)
+ .rodata.cst16  0x000000000007e16c       0x30 build/libmain-display.a(tracker_motion_estimator.o)
  .rodata.str1.1
-                0x000000000007e18c       0x47 build/libmain-display.a(tracker_publish.o)
+                0x000000000007e16c       0x47 build/libmain-display.a(tracker_publish.o)
  .rodata.str1.8
-                0x000000000007e18c       0x76 build/libmain-display.a(tracker_publish.o)
- .rodata.cst16  0x000000000007e18c       0x20 build/libmain-display.a(tracker_publish.o)
- .rodata.cst8   0x000000000007e18c       0x10 build/libmain-display.a(tracker_publish.o)
+                0x000000000007e16c       0x76 build/libmain-display.a(tracker_publish.o)
+ .rodata.cst16  0x000000000007e16c       0x20 build/libmain-display.a(tracker_publish.o)
+ .rodata.cst8   0x000000000007e16c       0x10 build/libmain-display.a(tracker_publish.o)
  .rodata.str1.1
-                0x000000000007e18c      0x190 build/libmain-display.a(video_manager.o)
+                0x000000000007e16c      0x190 build/libmain-display.a(video_manager.o)
  .rodata.str1.8
-                0x000000000007e18c      0x4e1 build/libmain-display.a(video_manager.o)
- .rodata        0x000000000007e18c       0x14 build/libmain-display.a(video_manager.o)
- .rodata.cst16  0x000000000007e1a0      0x140 build/libmain-display.a(video_manager.o)
- .rodata.cst8   0x000000000007e1a0       0x58 build/libmain-display.a(video_manager.o)
+                0x000000000007e16c      0x4e1 build/libmain-display.a(video_manager.o)
+ .rodata        0x000000000007e16c       0x14 build/libmain-display.a(video_manager.o)
+ .rodata.cst16  0x000000000007e180      0x140 build/libmain-display.a(video_manager.o)
+ .rodata.cst8   0x000000000007e180       0x58 build/libmain-display.a(video_manager.o)
  .rodata.str1.1
-                0x000000000007e1a0      0x1dd build/libmain-display.a(video_sources.o)
+                0x000000000007e180      0x1dd build/libmain-display.a(video_sources.o)
  .rodata.str1.8
-                0x000000000007e1a0      0x458 build/libmain-display.a(video_sources.o)
- .rodata        0x000000000007e1a0       0x2b build/libmain-display.a(video_sources.o)
- .rodata.cst16  0x000000000007e1cb       0x70 build/libmain-display.a(video_sources.o)
- .rodata.cst8   0x000000000007e1cb       0x20 build/libmain-display.a(video_sources.o)
+                0x000000000007e180      0x458 build/libmain-display.a(video_sources.o)
+ .rodata        0x000000000007e180       0x2b build/libmain-display.a(video_sources.o)
+ .rodata.cst16  0x000000000007e1ab       0x70 build/libmain-display.a(video_sources.o)
+ .rodata.cst8   0x000000000007e1ab       0x20 build/libmain-display.a(video_sources.o)
  .rodata.str1.1
-                0x000000000007e1cb       0xd7 build/libmain-display.a(video_capture_opencv.o)
+                0x000000000007e1ab       0xd7 build/libmain-display.a(video_capture_opencv.o)
  .rodata.str1.8
-                0x000000000007e1cb      0x12a build/libmain-display.a(video_capture_opencv.o)
- *fill*         0x000000000007e1cb       0x15 
- .rodata        0x000000000007e1e0      0x11e build/libmain-display.a(video_capture_opencv.o)
- *fill*         0x000000000007e2fe        0x2 
+                0x000000000007e1ab      0x12a build/libmain-display.a(video_capture_opencv.o)
+ *fill*         0x000000000007e1ab       0x15 
+ .rodata        0x000000000007e1c0      0x11e build/libmain-display.a(video_capture_opencv.o)
+ *fill*         0x000000000007e2de        0x2 
  .rodata._ZTSSt11_Mutex_baseILN9__gnu_cxx12_Lock_policyE2EE
-                0x000000000007e300       0x2f build/libmain-display.a(video_capture_opencv.o)
-                0x000000000007e300                typeinfo name for std::_Mutex_base<(__gnu_cxx::_Lock_policy)2>
- *fill*         0x000000000007e32f        0x1 
+                0x000000000007e2e0       0x2f build/libmain-display.a(video_capture_opencv.o)
+                0x000000000007e2e0                typeinfo name for std::_Mutex_base<(__gnu_cxx::_Lock_policy)2>
+ *fill*         0x000000000007e30f        0x1 
  .rodata._ZTSSt19_Sp_make_shared_tag
-                0x000000000007e330       0x18 build/libmain-display.a(video_capture_opencv.o)
-                0x000000000007e330                typeinfo name for std::_Sp_make_shared_tag
- *fill*         0x000000000007e348       0x18 
+                0x000000000007e310       0x18 build/libmain-display.a(video_capture_opencv.o)
+                0x000000000007e310                typeinfo name for std::_Sp_make_shared_tag
+ *fill*         0x000000000007e328       0x18 
  .rodata._ZTSSt16_Sp_counted_baseILN9__gnu_cxx12_Lock_policyE2EE
-                0x000000000007e360       0x34 build/libmain-display.a(video_capture_opencv.o)
-                0x000000000007e360                typeinfo name for std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>
- *fill*         0x000000000007e394        0x4 
+                0x000000000007e340       0x34 build/libmain-display.a(video_capture_opencv.o)
+                0x000000000007e340                typeinfo name for std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>
+ *fill*         0x000000000007e374        0x4 
  .rodata._ZZNSt19_Sp_make_shared_tag5_S_tiEvE5__tag
-                0x000000000007e398       0x10 build/libmain-display.a(video_capture_opencv.o)
-                0x000000000007e398                std::_Sp_make_shared_tag::_S_ti()::__tag
- .rodata.cst8   0x000000000007e3a8       0x38 build/libmain-display.a(video_capture_opencv.o)
+                0x000000000007e378       0x10 build/libmain-display.a(video_capture_opencv.o)
+                0x000000000007e378                std::_Sp_make_shared_tag::_S_ti()::__tag
+ .rodata.cst8   0x000000000007e388       0x38 build/libmain-display.a(video_capture_opencv.o)
  .rodata.str1.1
-                0x000000000007e3a8      0x291 build/libmain-display.a(window_manager.o)
+                0x000000000007e388      0x291 build/libmain-display.a(window_manager.o)
  .rodata.str1.8
-                0x000000000007e3a8      0x4e3 build/libmain-display.a(window_manager.o)
- *fill*         0x000000000007e3a8        0x8 
- .rodata        0x000000000007e3b0       0x2c build/libmain-display.a(window_manager.o)
- .rodata.cst8   0x000000000007e3dc      0x248 build/libmain-display.a(window_manager.o)
- .rodata.cst16  0x000000000007e3dc      0x550 build/libmain-display.a(window_manager.o)
- .rodata.cst2   0x000000000007e3dc        0x4 build/libmain-display.a(window_manager.o)
+                0x000000000007e388      0x4e3 build/libmain-display.a(window_manager.o)
+ *fill*         0x000000000007e388        0x8 
+ .rodata        0x000000000007e390       0x2c build/libmain-display.a(window_manager.o)
+ .rodata.cst8   0x000000000007e3bc      0x248 build/libmain-display.a(window_manager.o)
+ .rodata.cst16  0x000000000007e3bc      0x550 build/libmain-display.a(window_manager.o)
+ .rodata.cst2   0x000000000007e3bc        0x4 build/libmain-display.a(window_manager.o)
  .rodata.str1.1
-                0x000000000007e3e0      0x137 build/libmain-display.a(joystick_drop_listener.o)
- .rodata        0x000000000007e3e0      0x11c build/libmain-display.a(joystick_drop_listener.o)
+                0x000000000007e3c0      0x137 build/libmain-display.a(joystick_drop_listener.o)
+ .rodata        0x000000000007e3c0      0x11c build/libmain-display.a(joystick_drop_listener.o)
  .rodata.str1.8
-                0x000000000007e4fc      0x13a build/libmain-display.a(joystick_drop_listener.o)
- .rodata.cst4   0x000000000007e4fc        0x4 build/libmain-display.a(joystick_drop_listener.o)
- .rodata.cst16  0x000000000007e4fc       0x30 build/libmain-display.a(joystick_drop_listener.o)
- .rodata.cst8   0x000000000007e4fc       0x10 build/libmain-display.a(joystick_drop_listener.o)
+                0x000000000007e4dc      0x13a build/libmain-display.a(joystick_drop_listener.o)
+ .rodata.cst4   0x000000000007e4dc        0x4 build/libmain-display.a(joystick_drop_listener.o)
+ .rodata.cst16  0x000000000007e4dc       0x30 build/libmain-display.a(joystick_drop_listener.o)
+ .rodata.cst8   0x000000000007e4dc       0x10 build/libmain-display.a(joystick_drop_listener.o)
  .rodata.str1.1
-                0x000000000007e4fc      0x120 build/libmain-display.a(logger.o)
+                0x000000000007e4dc      0x120 build/libmain-display.a(logger.o)
  .rodata.str1.8
-                0x000000000007e4fc      0x204 build/libmain-display.a(logger.o)
+                0x000000000007e4dc      0x204 build/libmain-display.a(logger.o)
  .rodata.str1.1
-                0x000000000007e4fc      0x4ac build/libmain-display.a(tracker_control.o)
- *fill*         0x000000000007e4fc        0x4 
- .rodata        0x000000000007e500       0x5c build/libmain-display.a(tracker_control.o)
+                0x000000000007e4dc      0x4ac build/libmain-display.a(tracker_control.o)
+ *fill*         0x000000000007e4dc        0x4 
+ .rodata        0x000000000007e4e0       0x5c build/libmain-display.a(tracker_control.o)
  .rodata.str1.8
-                0x000000000007e55c       0x77 build/libmain-display.a(tracker_control.o)
- .rodata.cst16  0x000000000007e55c       0x50 build/libmain-display.a(tracker_control.o)
- .rodata.cst8   0x000000000007e55c       0x30 build/libmain-display.a(tracker_control.o)
+                0x000000000007e53c       0x77 build/libmain-display.a(tracker_control.o)
+ .rodata.cst16  0x000000000007e53c       0x50 build/libmain-display.a(tracker_control.o)
+ .rodata.cst8   0x000000000007e53c       0x30 build/libmain-display.a(tracker_control.o)
  .rodata.str1.1
-                0x000000000007e55c       0xb0 build/libmain-display.a(tracker_measurement.o)
+                0x000000000007e53c       0xb0 build/libmain-display.a(tracker_measurement.o)
  .rodata.str1.8
-                0x000000000007e55c       0x3a build/libmain-display.a(tracker_measurement.o)
- *fill*         0x000000000007e55c        0x4 
- .rodata        0x000000000007e560       0x70 build/libmain-display.a(tracker_measurement.o)
- .rodata.cst16  0x000000000007e5d0       0x50 build/libmain-display.a(tracker_measurement.o)
- .rodata.cst8   0x000000000007e5d0       0x78 build/libmain-display.a(tracker_measurement.o)
+                0x000000000007e53c       0x3a build/libmain-display.a(tracker_measurement.o)
+ *fill*         0x000000000007e53c        0x4 
+ .rodata        0x000000000007e540       0x70 build/libmain-display.a(tracker_measurement.o)
+ .rodata.cst16  0x000000000007e5b0       0x50 build/libmain-display.a(tracker_measurement.o)
+ .rodata.cst8   0x000000000007e5b0       0x78 build/libmain-display.a(tracker_measurement.o)
 
 .rodata1
  *(.rodata1)
 
-.eh_frame_hdr   0x000000000007e5d0     0x1d4c
+.eh_frame_hdr   0x000000000007e5b0     0x1d4c
  *(.eh_frame_hdr)
- .eh_frame_hdr  0x000000000007e5d0     0x1d4c /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
-                0x000000000007e5d0                __GNU_EH_FRAME_HDR
+ .eh_frame_hdr  0x000000000007e5b0     0x1d4c /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
+                0x000000000007e5b0                __GNU_EH_FRAME_HDR
  *(.eh_frame_entry .eh_frame_entry.*)
 
-.eh_frame       0x0000000000080320     0xd644
+.eh_frame       0x0000000000080300     0xd644
  *(.eh_frame)
- .eh_frame      0x0000000000080320       0x30 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
+ .eh_frame      0x0000000000080300       0x30 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
                                          0x2c (size before relaxing)
- *fill*         0x0000000000080350        0x0 
- .eh_frame      0x0000000000080350       0x28 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
+ *fill*         0x0000000000080330        0x0 
+ .eh_frame      0x0000000000080330       0x28 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
                                          0x40 (size before relaxing)
- .eh_frame      0x0000000000080378       0x18 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
+ .eh_frame      0x0000000000080358       0x18 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
                                          0x30 (size before relaxing)
- .eh_frame      0x0000000000080390       0x18 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
+ .eh_frame      0x0000000000080370       0x18 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
                                          0x30 (size before relaxing)
- .eh_frame      0x00000000000803a8       0x58 build/main.o
+ .eh_frame      0x0000000000080388       0x58 build/main.o
                                          0x70 (size before relaxing)
- .eh_frame      0x0000000000080400      0x390 build/gui.o
+ .eh_frame      0x00000000000803e0      0x390 build/gui.o
                                         0x3a8 (size before relaxing)
- .eh_frame      0x0000000000080790      0x6d0 build/hud.o
+ .eh_frame      0x0000000000080770      0x6d0 build/hud.o
                                         0x6e8 (size before relaxing)
- .eh_frame      0x0000000000080e60      0x5a8 build/context_menu.o
+ .eh_frame      0x0000000000080e40      0x5a8 build/context_menu.o
                                         0x5c0 (size before relaxing)
- .eh_frame      0x0000000000081408      0x2a0 build/window_manager.o
+ .eh_frame      0x00000000000813e8      0x2a0 build/window_manager.o
                                         0x2b8 (size before relaxing)
- .eh_frame      0x00000000000816a8      0x5b0 build/gui_tracking.o
+ .eh_frame      0x0000000000081688      0x5b0 build/gui_tracking.o
                                         0x5c8 (size before relaxing)
- .eh_frame      0x0000000000081c58      0x468 build/hud_overlays.o
+ .eh_frame      0x0000000000081c38      0x468 build/hud_overlays.o
                                         0x480 (size before relaxing)
- .eh_frame      0x00000000000820c0      0xb10 build/libmain-display.a(adsb_tracker.o)
+ .eh_frame      0x00000000000820a0      0xb10 build/libmain-display.a(adsb_tracker.o)
                                         0xb28 (size before relaxing)
- .eh_frame      0x0000000000082bd0      0x240 build/libmain-display.a(bgr_draw.o)
+ .eh_frame      0x0000000000082bb0      0x240 build/libmain-display.a(bgr_draw.o)
                                         0x258 (size before relaxing)
- .eh_frame      0x0000000000082e10      0xcb0 build/libmain-display.a(config_loader.o)
+ .eh_frame      0x0000000000082df0      0xcb0 build/libmain-display.a(config_loader.o)
                                         0xcc8 (size before relaxing)
- .eh_frame      0x0000000000083ac0      0x150 build/libmain-display.a(external_track_sender.o)
+ .eh_frame      0x0000000000083aa0      0x150 build/libmain-display.a(external_track_sender.o)
                                         0x168 (size before relaxing)
- .eh_frame      0x0000000000083c10      0x770 build/libmain-display.a(ipc_Channels.o)
+ .eh_frame      0x0000000000083bf0      0x770 build/libmain-display.a(ipc_Channels.o)
                                         0x788 (size before relaxing)
- .eh_frame      0x0000000000084380     0x1840 build/libmain-display.a(main_runtime.o)
+ .eh_frame      0x0000000000084360     0x1840 build/libmain-display.a(main_runtime.o)
                                        0x1858 (size before relaxing)
- .eh_frame      0x0000000000085bc0     0x1808 build/libmain-display.a(multicast_telemetry.o)
+ .eh_frame      0x0000000000085ba0     0x1808 build/libmain-display.a(multicast_telemetry.o)
                                        0x1820 (size before relaxing)
- .eh_frame      0x00000000000873c8      0xb20 build/libmain-display.a(panel_io.o)
+ .eh_frame      0x00000000000873a8      0xb20 build/libmain-display.a(panel_io.o)
                                         0xb38 (size before relaxing)
- .eh_frame      0x0000000000087ee8      0xbc8 build/libmain-display.a(radar_tracker.o)
+ .eh_frame      0x0000000000087ec8      0xbc8 build/libmain-display.a(radar_tracker.o)
                                         0xbe0 (size before relaxing)
- .eh_frame      0x0000000000088ab0      0x130 build/libmain-display.a(target_velocity_estimator.o)
+ .eh_frame      0x0000000000088a90      0x130 build/libmain-display.a(target_velocity_estimator.o)
                                         0x148 (size before relaxing)
- .eh_frame      0x0000000000088be0      0x1d0 build/libmain-display.a(tracker_motion_estimator.o)
+ .eh_frame      0x0000000000088bc0      0x1d0 build/libmain-display.a(tracker_motion_estimator.o)
                                         0x1e8 (size before relaxing)
- .eh_frame      0x0000000000088db0      0x1b0 build/libmain-display.a(tracker_publish.o)
+ .eh_frame      0x0000000000088d90      0x1b0 build/libmain-display.a(tracker_publish.o)
                                         0x1c8 (size before relaxing)
- .eh_frame      0x0000000000088f60      0x8c0 build/libmain-display.a(video_manager.o)
+ .eh_frame      0x0000000000088f40      0x8c0 build/libmain-display.a(video_manager.o)
                                         0x8d8 (size before relaxing)
- .eh_frame      0x0000000000089820      0x748 build/libmain-display.a(video_sources.o)
+ .eh_frame      0x0000000000089800      0x748 build/libmain-display.a(video_sources.o)
                                         0x760 (size before relaxing)
- .eh_frame      0x0000000000089f68      0x690 build/libmain-display.a(video_capture_opencv.o)
+ .eh_frame      0x0000000000089f48      0x690 build/libmain-display.a(video_capture_opencv.o)
                                         0x6a8 (size before relaxing)
- .eh_frame      0x000000000008a5f8     0x1ff8 build/libmain-display.a(window_manager.o)
+ .eh_frame      0x000000000008a5d8     0x1ff8 build/libmain-display.a(window_manager.o)
                                        0x2010 (size before relaxing)
- .eh_frame      0x000000000008c5f0      0x448 build/libmain-display.a(joystick_drop_listener.o)
+ .eh_frame      0x000000000008c5d0      0x448 build/libmain-display.a(joystick_drop_listener.o)
                                         0x460 (size before relaxing)
- .eh_frame      0x000000000008ca38      0x6b0 build/libmain-display.a(logger.o)
+ .eh_frame      0x000000000008ca18      0x6b0 build/libmain-display.a(logger.o)
                                         0x6c8 (size before relaxing)
- .eh_frame      0x000000000008d0e8      0x550 build/libmain-display.a(tracker_control.o)
+ .eh_frame      0x000000000008d0c8      0x550 build/libmain-display.a(tracker_control.o)
                                         0x568 (size before relaxing)
- .eh_frame      0x000000000008d638      0x328 build/libmain-display.a(tracker_measurement.o)
+ .eh_frame      0x000000000008d618      0x328 build/libmain-display.a(tracker_measurement.o)
                                         0x340 (size before relaxing)
- .eh_frame      0x000000000008d960        0x4 /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o
+ .eh_frame      0x000000000008d940        0x4 /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o
  *(.eh_frame.*)
 
-.sframe         0x000000000008d964        0x0
+.sframe         0x000000000008d944        0x0
  *(.sframe)
- .sframe        0x000000000008d964        0x0 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
- .sframe        0x000000000008d964        0x0 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
+ .sframe        0x000000000008d944        0x0 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
+ .sframe        0x000000000008d944        0x0 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
  *(.sframe.*)
 
 .gcc_except_table
-                0x000000000008d964      0x1f8
+                0x000000000008d944      0x1f8
  *(.gcc_except_table .gcc_except_table.*)
  .gcc_except_table
-                0x000000000008d964      0x1f8 build/libmain-display.a(video_capture_opencv.o)
+                0x000000000008d944      0x1f8 build/libmain-display.a(video_capture_opencv.o)
 
 .gnu_extab
  *(.gnu_extab*)
@@ -2114,35 +2114,35 @@ LOAD /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
 .debug_pubnames
  *(.debug_pubnames)
 
-.debug_info     0x0000000000000000    0xf1826
+.debug_info     0x0000000000000000    0xf181e
  *(.debug_info .gnu.linkonce.wi.*)
  .debug_info    0x0000000000000000     0x1dba build/main.o
  .debug_info    0x0000000000001dba     0x5e35 build/gui.o
  .debug_info    0x0000000000007bef    0x10cab build/hud.o
  .debug_info    0x000000000001889a     0x879f build/context_menu.o
  .debug_info    0x0000000000021039     0x51e8 build/window_manager.o
- .debug_info    0x0000000000026221     0x77fb build/gui_tracking.o
- .debug_info    0x000000000002da1c     0x3b3d build/hud_overlays.o
- .debug_info    0x0000000000031559     0xa2e9 build/libmain-display.a(adsb_tracker.o)
- .debug_info    0x000000000003b842      0xd57 build/libmain-display.a(bgr_draw.o)
- .debug_info    0x000000000003c599     0xc598 build/libmain-display.a(config_loader.o)
- .debug_info    0x0000000000048b31      0xd33 build/libmain-display.a(external_track_sender.o)
- .debug_info    0x0000000000049864     0x7868 build/libmain-display.a(ipc_Channels.o)
- .debug_info    0x00000000000510cc    0x1584b build/libmain-display.a(main_runtime.o)
- .debug_info    0x0000000000066917    0x12b3f build/libmain-display.a(multicast_telemetry.o)
- .debug_info    0x0000000000079456     0x73de build/libmain-display.a(panel_io.o)
- .debug_info    0x0000000000080834     0xa6e1 build/libmain-display.a(radar_tracker.o)
- .debug_info    0x000000000008af15      0xc96 build/libmain-display.a(target_velocity_estimator.o)
- .debug_info    0x000000000008bbab     0x200a build/libmain-display.a(tracker_motion_estimator.o)
- .debug_info    0x000000000008dbb5     0x3af7 build/libmain-display.a(tracker_publish.o)
- .debug_info    0x00000000000916ac     0x94cd build/libmain-display.a(video_manager.o)
- .debug_info    0x000000000009ab79     0x6931 build/libmain-display.a(video_sources.o)
- .debug_info    0x00000000000a14aa    0x2bb1d build/libmain-display.a(video_capture_opencv.o)
- .debug_info    0x00000000000ccfc7    0x13d93 build/libmain-display.a(window_manager.o)
- .debug_info    0x00000000000e0d5a     0x5154 build/libmain-display.a(joystick_drop_listener.o)
- .debug_info    0x00000000000e5eae     0x3e2b build/libmain-display.a(logger.o)
- .debug_info    0x00000000000e9cd9     0x4911 build/libmain-display.a(tracker_control.o)
- .debug_info    0x00000000000ee5ea     0x323c build/libmain-display.a(tracker_measurement.o)
+ .debug_info    0x0000000000026221     0x77f3 build/gui_tracking.o
+ .debug_info    0x000000000002da14     0x3b3d build/hud_overlays.o
+ .debug_info    0x0000000000031551     0xa2e9 build/libmain-display.a(adsb_tracker.o)
+ .debug_info    0x000000000003b83a      0xd57 build/libmain-display.a(bgr_draw.o)
+ .debug_info    0x000000000003c591     0xc598 build/libmain-display.a(config_loader.o)
+ .debug_info    0x0000000000048b29      0xd33 build/libmain-display.a(external_track_sender.o)
+ .debug_info    0x000000000004985c     0x7868 build/libmain-display.a(ipc_Channels.o)
+ .debug_info    0x00000000000510c4    0x1584b build/libmain-display.a(main_runtime.o)
+ .debug_info    0x000000000006690f    0x12b3f build/libmain-display.a(multicast_telemetry.o)
+ .debug_info    0x000000000007944e     0x73de build/libmain-display.a(panel_io.o)
+ .debug_info    0x000000000008082c     0xa6e1 build/libmain-display.a(radar_tracker.o)
+ .debug_info    0x000000000008af0d      0xc96 build/libmain-display.a(target_velocity_estimator.o)
+ .debug_info    0x000000000008bba3     0x200a build/libmain-display.a(tracker_motion_estimator.o)
+ .debug_info    0x000000000008dbad     0x3af7 build/libmain-display.a(tracker_publish.o)
+ .debug_info    0x00000000000916a4     0x94cd build/libmain-display.a(video_manager.o)
+ .debug_info    0x000000000009ab71     0x6931 build/libmain-display.a(video_sources.o)
+ .debug_info    0x00000000000a14a2    0x2bb1d build/libmain-display.a(video_capture_opencv.o)
+ .debug_info    0x00000000000ccfbf    0x13d93 build/libmain-display.a(window_manager.o)
+ .debug_info    0x00000000000e0d52     0x5154 build/libmain-display.a(joystick_drop_listener.o)
+ .debug_info    0x00000000000e5ea6     0x3e2b build/libmain-display.a(logger.o)
+ .debug_info    0x00000000000e9cd1     0x4911 build/libmain-display.a(tracker_control.o)
+ .debug_info    0x00000000000ee5e2     0x323c build/libmain-display.a(tracker_measurement.o)
 
 .debug_abbrev   0x0000000000000000     0xbc29
  *(.debug_abbrev)
@@ -2174,35 +2174,35 @@ LOAD /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
  .debug_abbrev  0x000000000000b0f0      0x5bc build/libmain-display.a(tracker_control.o)
  .debug_abbrev  0x000000000000b6ac      0x57d build/libmain-display.a(tracker_measurement.o)
 
-.debug_line     0x0000000000000000    0x52be0
+.debug_line     0x0000000000000000    0x52bdc
  *(.debug_line .debug_line.* .debug_line_end)
  .debug_line    0x0000000000000000      0x42f build/main.o
  .debug_line    0x000000000000042f     0x124a build/gui.o
  .debug_line    0x0000000000001679     0x3b77 build/hud.o
  .debug_line    0x00000000000051f0     0x1c28 build/context_menu.o
  .debug_line    0x0000000000006e18      0xaa5 build/window_manager.o
- .debug_line    0x00000000000078bd     0x1f62 build/gui_tracking.o
- .debug_line    0x000000000000981f      0xbf0 build/hud_overlays.o
- .debug_line    0x000000000000a40f     0x55fc build/libmain-display.a(adsb_tracker.o)
- .debug_line    0x000000000000fa0b      0x84a build/libmain-display.a(bgr_draw.o)
- .debug_line    0x0000000000010255     0x51d0 build/libmain-display.a(config_loader.o)
- .debug_line    0x0000000000015425      0x540 build/libmain-display.a(external_track_sender.o)
- .debug_line    0x0000000000015965     0x3192 build/libmain-display.a(ipc_Channels.o)
- .debug_line    0x0000000000018af7     0x8403 build/libmain-display.a(main_runtime.o)
- .debug_line    0x0000000000020efa     0xa60e build/libmain-display.a(multicast_telemetry.o)
- .debug_line    0x000000000002b508     0x3e20 build/libmain-display.a(panel_io.o)
- .debug_line    0x000000000002f328     0x52ba build/libmain-display.a(radar_tracker.o)
- .debug_line    0x00000000000345e2      0x5b2 build/libmain-display.a(target_velocity_estimator.o)
- .debug_line    0x0000000000034b94      0xf9a build/libmain-display.a(tracker_motion_estimator.o)
- .debug_line    0x0000000000035b2e      0x8f2 build/libmain-display.a(tracker_publish.o)
- .debug_line    0x0000000000036420     0x4a16 build/libmain-display.a(video_manager.o)
- .debug_line    0x000000000003ae36     0x25ed build/libmain-display.a(video_sources.o)
- .debug_line    0x000000000003d423     0x329f build/libmain-display.a(video_capture_opencv.o)
- .debug_line    0x00000000000406c2     0xb22d build/libmain-display.a(window_manager.o)
- .debug_line    0x000000000004b8ef     0x233b build/libmain-display.a(joystick_drop_listener.o)
- .debug_line    0x000000000004dc2a     0x1852 build/libmain-display.a(logger.o)
- .debug_line    0x000000000004f47c     0x203d build/libmain-display.a(tracker_control.o)
- .debug_line    0x00000000000514b9     0x1727 build/libmain-display.a(tracker_measurement.o)
+ .debug_line    0x00000000000078bd     0x1f5e build/gui_tracking.o
+ .debug_line    0x000000000000981b      0xbf0 build/hud_overlays.o
+ .debug_line    0x000000000000a40b     0x55fc build/libmain-display.a(adsb_tracker.o)
+ .debug_line    0x000000000000fa07      0x84a build/libmain-display.a(bgr_draw.o)
+ .debug_line    0x0000000000010251     0x51d0 build/libmain-display.a(config_loader.o)
+ .debug_line    0x0000000000015421      0x540 build/libmain-display.a(external_track_sender.o)
+ .debug_line    0x0000000000015961     0x3192 build/libmain-display.a(ipc_Channels.o)
+ .debug_line    0x0000000000018af3     0x8403 build/libmain-display.a(main_runtime.o)
+ .debug_line    0x0000000000020ef6     0xa60e build/libmain-display.a(multicast_telemetry.o)
+ .debug_line    0x000000000002b504     0x3e20 build/libmain-display.a(panel_io.o)
+ .debug_line    0x000000000002f324     0x52ba build/libmain-display.a(radar_tracker.o)
+ .debug_line    0x00000000000345de      0x5b2 build/libmain-display.a(target_velocity_estimator.o)
+ .debug_line    0x0000000000034b90      0xf9a build/libmain-display.a(tracker_motion_estimator.o)
+ .debug_line    0x0000000000035b2a      0x8f2 build/libmain-display.a(tracker_publish.o)
+ .debug_line    0x000000000003641c     0x4a16 build/libmain-display.a(video_manager.o)
+ .debug_line    0x000000000003ae32     0x25ed build/libmain-display.a(video_sources.o)
+ .debug_line    0x000000000003d41f     0x329f build/libmain-display.a(video_capture_opencv.o)
+ .debug_line    0x00000000000406be     0xb22d build/libmain-display.a(window_manager.o)
+ .debug_line    0x000000000004b8eb     0x233b build/libmain-display.a(joystick_drop_listener.o)
+ .debug_line    0x000000000004dc26     0x1852 build/libmain-display.a(logger.o)
+ .debug_line    0x000000000004f478     0x203d build/libmain-display.a(tracker_control.o)
+ .debug_line    0x00000000000514b5     0x1727 build/libmain-display.a(tracker_measurement.o)
 
 .debug_frame
  *(.debug_frame)

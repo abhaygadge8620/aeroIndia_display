@@ -517,8 +517,8 @@ static void draw_target_generator_box(const App *app, const TrackContext *ctx,
         PangoFontDescription *font = pango_font_description_new();
         int tw, th;
         double tx, ty;
-        g_snprintf(label, sizeof(label), "%s  PAN %.1f  TILT %.1f  %.0f m",
-                   target->target_id, shown_pan, target->elevation_deg, target->range_m);
+        g_snprintf(label, sizeof(label), "PAN %.1f  TILT %.1f",
+                   shown_pan, target->elevation_deg);
         pango_font_description_set_family(font, "Inter");
         pango_font_description_set_absolute_size(font, 14 * PANGO_SCALE);
         pango_font_description_set_weight(font, PANGO_WEIGHT_BOLD);
