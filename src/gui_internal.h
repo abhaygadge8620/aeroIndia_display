@@ -49,6 +49,11 @@ struct GuiApp {
     int target_socket;
     HudTargetGenerator target_generator;
     gint64 target_received_us;
+    /* On-screen target box, eased toward its drive-relative position so the
+     * operator sees it glide to the centre as the drive slews onto the target. */
+    double target_box_x, target_box_y, target_box_side;
+    gint64 target_box_us;
+    bool target_box_shown, target_box_moving;
     /* WindowManager overlays and the manual track flow (gui_tracking.c);
      * points are artboard pixels, the WindowManager's display space. */
     HudOverlays *overlays;

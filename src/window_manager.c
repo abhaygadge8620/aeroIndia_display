@@ -46,7 +46,8 @@ static gboolean redraw(gpointer data) {
 /* Polls for a newer shared frame; workers never touch GTK. */
 static gboolean video_tick(gpointer data) {
     App *app = data;
-    if (gui_refresh_services(app, false))
+    /* Also repaint while the target box is still gliding toward its place. */
+    if (gui_refresh_services(app, false) || app->target_box_moving)
         gtk_widget_queue_draw(app->drawing);
     return G_SOURCE_CONTINUE;
 }

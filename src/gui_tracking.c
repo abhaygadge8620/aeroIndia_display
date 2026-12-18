@@ -452,7 +452,7 @@ static void draw_target_brackets(cairo_t *cr, double x, double y, double side) {
  * into the fitted frame; without video it uses the PAN (16.3 px/deg) and
  * ELEVATION (17.15 px/deg) tape scales so it lines up with those tapes.  A
  * target outside the view is pinned to the view edge in its direction. */
-static void draw_target_generator_box(const App *app, const TrackContext *ctx,
+static void draw_target_generator_box(App *app, const TrackContext *ctx,
                                       cairo_t *cr) {
     const double rad = 3.14159265358979323846 / 180.0;
     const HudTargetGenerator *target = &app->target_generator;
@@ -461,7 +461,10 @@ static void draw_target_generator_box(const App *app, const TrackContext *ctx,
     double left = 0.0, top = 0.0, right = HUD_LOGICAL_WIDTH, bottom = HUD_LOGICAL_HEIGHT;
     bool video = false;
     char label[128];
-    if (!app->overlay_enabled[2] || !target->valid) return;
+    if (!app->overlay_enabled[2] || !target->valid) {
+        app->target_box_shown = app->target_box_moving = false;
+        return;
+    }
 
     drive_display_deg(app, &drive_pan, &drive_tilt);   /* 0/0 without drive */
     target_pan = target->bearing_deg;
@@ -506,6 +509,30 @@ static void draw_target_generator_box(const App *app, const TrackContext *ctx,
     x = fmin(fmax(x, left + side / 2.0 + 2.0), right - side / 2.0 - 2.0);
     y = fmin(fmax(y, top + side / 2.0 + 2.0), bottom - side / 2.0 - 2.0);
 
+    /* Glide toward the computed position (time constant 0.12 s) instead of
+     * jumping on each 100 ms telemetry tick; first appearance is immediate. */
+    {
+        const gint64 now = g_get_monotonic_time();
+        if (!app->target_box_shown) {
+            app->target_box_x = x;
+            app->target_box_y = y;
+            app->target_box_side = side;
+        } else {
+            const double dt = CLAMP((now - app->target_box_us) / 1e6, 0.0, 0.5);
+            const double k = 1.0 - exp(-dt / 0.12);
+            app->target_box_x += (x - app->target_box_x) * k;
+            app->target_box_y += (y - app->target_box_y) * k;
+            app->target_box_side += (side - app->target_box_side) * k;
+        }
+        app->target_box_us = now;
+        app->target_box_shown = true;
+        app->target_box_moving = fabs(x - app->target_box_x) > 0.3 ||
+                                 fabs(y - app->target_box_y) > 0.3;
+        x = app->target_box_x;
+        y = app->target_box_y;
+        side = app->target_box_side;
+    }
+
     cairo_save(cr);
     cairo_set_source_rgba(cr, 0.0, 0.95, 1.0, 0.95);
     cairo_set_line_width(cr, 2.5);
@@ -517,8 +544,9 @@ static void draw_target_generator_box(const App *app, const TrackContext *ctx,
         PangoFontDescription *font = pango_font_description_new();
         int tw, th;
         double tx, ty;
-        g_snprintf(label, sizeof(label), "PAN %.1f  TILT %.1f",
-                   shown_pan, target->elevation_deg);
+        const bool drive_live = app->have_diagnostics && app->diagnostics.drive_valid;
+        g_snprintf(label, sizeof(label), "PAN %.1f  TILT %.1f%s",
+                   shown_pan, target->elevation_deg, drive_live ? "" : "  NO DRIVE");
         pango_font_description_set_family(font, "Inter");
         pango_font_description_set_absolute_size(font, 14 * PANGO_SCALE);
         pango_font_description_set_weight(font, PANGO_WEIGHT_BOLD);
